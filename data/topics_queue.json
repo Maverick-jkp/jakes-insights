@@ -83958,499 +83958,412 @@
       "completed_at": "2026-11-27T19:47:29.043871+00:00"
     },
     {
-      "id": "5050-en-buying-guide-Claude-Code-agents:-",
-      "keyword": "Claude Code agents: are AI coding tools worth it for non-developers",
+      "id": "5050-en-buying-guide-AI-agent-browser-too",
+      "keyword": "AI agent browser tool worth it for non-developers",
       "category": "buying-guide",
       "lang": "en",
       "priority": 8,
       "status": "pending",
-      "created_at": "2026-11-28T16:01:47.344102",
+      "created_at": "2026-12-02T04:06:33.618588",
       "retry_count": 0,
       "keyword_type": "trend",
-      "search_intent": "Non-technical users want to know if AI agent tools are approachable before spending money",
-      "angle": "Honest evaluation of Claude Code tools from a non-developer perspective",
+      "search_intent": "Users curious about how AI agents are evolving and whether they need to care about it",
+      "angle": "Non-technical explainer on what AI-native browsers are and why the average person should pay attention",
       "competition_level": "low",
       "references": [
         {
-          "title": "Claude Code vs Codex: Which AI Coding Agent Fits Your Team? | Arcforma",
-          "url": "https://arcforma.ai/blog/claude-code-vs-codex",
-          "source": "arcforma.ai"
+          "title": "10 Best Agentic Browsers for AI Automation in 2026",
+          "url": "https://brightdata.com/blog/ai/best-agent-browsers",
+          "source": "brightdata.com"
         },
         {
-          "title": "Codex vs Claude Code: A Complete Workflow and Selection Guide for AI Coding Agents - KongchangAI",
-          "url": "https://kongchang.com/en/articles/codex-vs-claude-code-a-complete-workflow-and-selection-guide-for-ai-coding-agents",
-          "source": "kongchang.com"
-        },
-        {
-          "title": "AI Coding Agents in 2026: The 12 Best Compared and Priced",
-          "url": "https://the-aischool.com/guides/best-ai-coding-agents",
-          "source": "the-aischool.com"
+          "title": "Best Browser Automation Tools: 8 Free & Open-Source Picks",
+          "url": "https://www.skyvern.com/blog/best-free-open-source-browser-automation-tools-in-2025/",
+          "source": "www.skyvern.com"
         }
       ],
       "expiry_days": 3,
       "content_type_hint": "BREAKING"
     },
     {
-      "id": "5051-en-ai-Microsoft-Decision-1",
-      "keyword": "Microsoft Decision 1.1 model: what it means for everyday AI users",
-      "category": "ai",
-      "lang": "en",
-      "priority": 8,
-      "status": "pending",
-      "created_at": "2026-11-28T16:01:47.344142",
-      "retry_count": 0,
-      "keyword_type": "trend",
-      "search_intent": "General audience wants a plain-English explanation of what a 'decision model' is and why it matters",
-      "angle": "Demystify enterprise AI for everyday readers — real-world scenarios where this affects them",
-      "competition_level": "low",
-      "references": [
-        {
-          "title": "Microsoft Decision-1.1 Officially Released: A Faster, More Accurate Decision Model - KongchangAI",
-          "url": "https://kongchang.com/en/articles/microsoft-decision-1-1-officially-released-a-faster-more-accurate-decision-model",
-          "source": "kongchang.com"
-        },
-        {
-          "title": "Microsoft Decision 1.1: Price, Benchmark & How It Works | Sumus",
-          "url": "https://sumus.im/blog/microsoft-decision-1-1",
-          "source": "sumus.im"
-        },
-        {
-          "title": "New Microsoft AI Models: Nov 2026 Guide - DEV Community",
-          "url": "https://dev.to/yardphantom/new-microsoft-ai-models-nov-2026-guide-2jnj",
-          "source": "dev.to"
-        }
-      ],
-      "expiry_days": 3,
-      "content_type_hint": "BREAKING"
-    },
-    {
-      "id": "5052-en-tech-economy-open-source-Datadog-",
-      "keyword": "open-source Datadog alternative: is Dex Telemetry worth switching to",
+      "id": "5051-en-tech-economy-AI-tools-that-reply-",
+      "keyword": "AI tools that reply to your Google reviews: smart or risky for small business",
       "category": "tech-economy",
       "lang": "en",
       "priority": 7,
       "status": "pending",
-      "created_at": "2026-11-28T16:01:47.344165",
+      "created_at": "2026-12-02T04:06:33.618683",
       "retry_count": 0,
       "keyword_type": "trend",
-      "search_intent": "Small teams and indie developers searching for cost-effective monitoring after Datadog price shock",
-      "angle": "Cost-first framing — who actually saves money switching and who does not",
+      "search_intent": "Small business owners or freelancers wondering if AI-generated review responses hurt authenticity",
+      "angle": "Honest risk-benefit breakdown for non-tech small business owners considering AI automation",
       "competition_level": "low",
       "references": [
         {
-          "title": "Dex Telemetry - Open-source Datadog for analytics | ProductCool",
-          "url": "https://www.productcool.com/product/dex-telemetry",
-          "source": "www.productcool.com"
+          "title": "AI Review Response Generators Worth Using in 2026",
+          "url": "https://praising.ai/blog/ai-review-response-generators",
+          "source": "praising.ai"
         },
         {
-          "title": "Datadog Alternatives (2026): 8 Tools Without Per-Host Pricing",
-          "url": "https://maple.dev/alternatives/datadog/",
-          "source": "maple.dev"
-        },
-        {
-          "title": "Dex Telemetry: Open-source Datadog for analytics | Prori",
-          "url": "https://prori.ai/products/dex-telemetry--1d1a6a17-0818-4073-a5dd-f706e245943a",
-          "source": "prori.ai"
+          "title": "Best AI Review Management Software for Local Businesses (2026)",
+          "url": "https://mshahid.com/blog/best-ai-review-management-software-for-local-businesses",
+          "source": "mshahid.com"
         }
       ],
       "expiry_days": 3,
       "content_type_hint": "BREAKING"
     },
     {
-      "id": "5053-en-side-income-TikTok-SEO-for-small",
-      "keyword": "TikTok SEO for small business: does it actually drive sales in 2025",
+      "id": "5052-en-side-income-generate-videos-insi",
+      "keyword": "generate videos inside ChatGPT: VideoGen plugin tested by a non-editor",
       "category": "side-income",
       "lang": "en",
-      "priority": 8,
+      "priority": 9,
       "status": "pending",
-      "created_at": "2026-11-28T16:01:47.344186",
+      "created_at": "2026-12-02T04:06:33.618719",
       "retry_count": 0,
       "keyword_type": "trend",
-      "search_intent": "Non-technical small business owners and freelancers want to know if TikTok SEO is a real growth channel",
-      "angle": "Practical guide with realistic expectations — not every business benefits equally",
+      "search_intent": "Non-creators and solopreneurs looking for the easiest way to produce video content with AI",
+      "angle": "Real-world usability test from a zero-video-experience perspective — what you can and cannot do",
       "competition_level": "medium",
       "references": [
         {
-          "title": "TikTok SEO Guide 2026",
-          "url": "https://metricool.com/tiktok-seo/",
-          "source": "metricool.com"
-        },
-        {
-          "title": "TikTok Shop lets sellers suggest 5 searches under creators' videos",
-          "url": "https://ppc.land/tiktok-shop-lets-sellers-suggest-5-searches-under-creators-videos/",
-          "source": "ppc.land"
-        },
-        {
-          "title": "TikTok Shop Statistics (2026) – Revenue & Sales Data",
-          "url": "https://www.demandsage.com/tiktok-shop-statistics/",
-          "source": "www.demandsage.com"
-        }
-      ],
-      "expiry_days": 3,
-      "content_type_hint": "BREAKING"
-    },
-    {
-      "id": "5054-ko-tech-economy-AI-에이전트-도구,-비개발자도-써볼",
-      "keyword": "AI 에이전트 도구, 비개발자도 써볼 만한가 2025",
-      "category": "tech-economy",
-      "lang": "ko",
-      "priority": 9,
-      "status": "pending",
-      "created_at": "2026-11-28T16:01:47.344204",
-      "retry_count": 0,
-      "keyword_type": "trend",
-      "search_intent": "AI에 관심 있는 직장인·마케터가 에이전트 툴이 자신에게도 의미 있는지 판단하려는 목적",
-      "angle": "코딩 없이 AI 에이전트를 활용하는 현실적인 범위와 한계를 솔직하게 정리",
-      "competition_level": "low",
-      "references": [
-        {
-          "title": "<구글 60페이지 가이드북으로 나만의 AI 에이전트 구축해 업무 시간 80% 줄이는 3가지 방법> - TILNOTE",
-          "url": "https://tilnote.io/en/pages/6b0ac0a56e5e406799c40052",
-          "source": "tilnote.io"
-        },
-        {
-          "title": "feat: 에이전트 스킬·MCP 트렌드의 비개발자 관점 번역·비교 콘텐츠 파이프라인 확장 · Issue #51 · Dobbymin/alkok-be · GitHub",
-          "url": "https://github.com/Dobbymin/alkok-be/issues/51",
-          "source": "github.com"
-        }
-      ],
-      "expiry_days": 3,
-      "content_type_hint": "BREAKING"
-    },
-    {
-      "id": "5055-ko-ai-Microsoft-AI-의사결정-모델",
-      "keyword": "Microsoft AI 의사결정 모델, 직장인 업무에 뭐가 달라지나",
-      "category": "ai",
-      "lang": "ko",
-      "priority": 8,
-      "status": "pending",
-      "created_at": "2026-11-28T16:01:47.344226",
-      "retry_count": 0,
-      "keyword_type": "trend",
-      "search_intent": "AI 뉴스를 접한 일반 직장인이 자신의 일과 어떤 관련이 있는지 궁금해서 검색",
-      "angle": "기술 설명보다 '이게 나한테 어떤 의미인지'에 집중한 일반인 향 해설",
-      "competition_level": "low",
-      "references": [
-        {
-          "title": "Coding, Decisions, and Image Editing: Which AI Models Should Your Business Use? | Microsoft Communit",
-          "url": "https://techcommunity.microsoft.com/blog/azuredevcommunityblog/coding-decisions-and-image-editing-which-ai-models-should-your-business-use/4575684",
-          "source": "techcommunity.microsoft.com"
-        },
-        {
-          "title": "Microsoft-Decision-1.1 - Microsoft's decision model: calibrated, 2x faster, now GA | ProductCool",
-          "url": "https://www.productcool.com/product/microsoft-decision-1-1",
+          "title": "VideoGen ChatGPT Plugin - Generate and edit videos in ChatGPT; ChatGPT video generator | ProductCool",
+          "url": "https://www.productcool.com/product/videogen-chatgpt-plugin",
           "source": "www.productcool.com"
         },
         {
-          "title": "Microsoft Decision-1.1 Officially Released: A Faster, More Accurate Decision Model - KongchangAI",
-          "url": "https://kongchang.com/en/articles/microsoft-decision-1-1-officially-released-a-faster-more-accurate-decision-model",
+          "title": "Can ChatGPT Make Videos? No, But Plugins Can (2026) | Kenerate AI",
+          "url": "https://kenerateai.com/blogs/can-chatgpt-make-videos",
+          "source": "kenerateai.com"
+        },
+        {
+          "title": "VideoGen ChatGPT Plugin · Nvdium",
+          "url": "https://nvdium.com/en/articles/547769366",
+          "source": "nvdium.com"
+        }
+      ],
+      "expiry_days": 3,
+      "content_type_hint": "BREAKING"
+    },
+    {
+      "id": "5053-en-ai-Xiaomi-open-source-v",
+      "keyword": "Xiaomi open-source vision AI model: should you care if you're not a developer",
+      "category": "ai",
+      "lang": "en",
+      "priority": 8,
+      "status": "pending",
+      "created_at": "2026-12-02T04:06:33.618749",
+      "retry_count": 0,
+      "keyword_type": "trend",
+      "search_intent": "General tech readers curious about open-source AI competition and what Xiaomi releasing AI means geopolitically and practically",
+      "angle": "Plain-English explainer on what pixel-level vision AI is and who benefits from free access to it",
+      "competition_level": "low",
+      "references": [
+        {
+          "title": "Xiaomi Open-Sources Four-Billion-Parameter Vision Model | Wisevoter",
+          "url": "https://wisevoter.com/world/2026/11/30/xiaomi-open-sources-xiaomi-lens-0-vision-model",
+          "source": "wisevoter.com"
+        },
+        {
+          "title": "Xiaomi Open-Sources 4B Model Lens-0: Pixel-Level Grounding and Visual Reasoning - KongchangAI",
+          "url": "https://kongchang.com/en/articles/xiaomi-open-sources-4b-model-lens-0-pixel-level-grounding-and-visual-reasoning",
           "source": "kongchang.com"
-        }
-      ],
-      "expiry_days": 3,
-      "content_type_hint": "BREAKING"
-    },
-    {
-      "id": "5056-ko-tech-economy-GitHub-레포-AI로-분석,-개발",
-      "keyword": "GitHub 레포 AI로 분석, 개발 모르는 사람도 쓸 수 있나",
-      "category": "tech-economy",
-      "lang": "ko",
-      "priority": 7,
-      "status": "pending",
-      "created_at": "2026-11-28T16:01:47.344244",
-      "retry_count": 0,
-      "keyword_type": "trend",
-      "search_intent": "비개발자 직군(기획자, 마케터, 학생)이 GitHub를 업무에 활용할 수 있는지 탐색",
-      "angle": "GitHub 접근 장벽을 AI가 낮춰줄 수 있는지 현실적으로 테스트하는 관점",
-      "competition_level": "low",
-      "references": [
-        {
-          "title": "GitHub - repowise-dev/repowise: Codebase intelligence for AI and humans: code health scores, auto-ge",
-          "url": "https://github.com/repowise-dev/repowise",
-          "source": "github.com"
-        }
-      ],
-      "expiry_days": 3,
-      "content_type_hint": "BREAKING"
-    },
-    {
-      "id": "5057-ko-tech-economy-티끌-같던-Datadog-비용,-오픈",
-      "keyword": "티끌 같던 Datadog 비용, 오픈소스 대안으로 진짜 절약 가능한가",
-      "category": "tech-economy",
-      "lang": "ko",
-      "priority": 7,
-      "status": "pending",
-      "created_at": "2026-11-28T16:01:47.344266",
-      "retry_count": 0,
-      "keyword_type": "trend",
-      "search_intent": "스타트업 실무자나 개인 개발자가 Datadog 비용 대비 대안을 찾아보는 맥락",
-      "angle": "비용 절감 실현 가능성을 중심으로 — 어떤 팀에 맞고 어떤 팀엔 안 맞는지 솔직 정리",
-      "competition_level": "low",
-      "references": [
-        {
-          "title": "Datadog Alternatives (2026): 8 Tools Without Per-Host Pricing",
-          "url": "https://maple.dev/alternatives/datadog/",
-          "source": "maple.dev"
         },
         {
-          "title": "Datadog Competitors in 2026: 10 Best Alternatives Ranked",
-          "url": "https://openobserve.ai/blog/datadog-competitors/",
-          "source": "openobserve.ai"
-        },
-        {
-          "title": "Why Your $8000/Month Datadog Bill Could Be Replaced by One Go Binary | by Ark Protocol | Nov, 2026 |",
-          "url": "https://medium.com/@ArkProtocol1/why-your-8000-month-datadog-bill-could-be-replaced-by-one-go-binary-700d3d32ec6e",
-          "source": "medium.com"
+          "title": "Xiaomi-Lens-0: A 4B open model that points to objects at pixel level | Product Hunt",
+          "url": "https://producthunt.com/products/xiaomi-lens-0?amp=&amp=",
+          "source": "producthunt.com"
         }
       ],
       "expiry_days": 3,
       "content_type_hint": "BREAKING"
     },
     {
-      "id": "5058-ko-side-income-AI-자동화-마케팅-도구,-혼자-창업",
-      "keyword": "AI 자동화 마케팅 도구, 혼자 창업하는 사람한테 진짜 쓸모 있나",
+      "id": "5054-ko-side-income-ChatGPT로-영상-만들기,-편집-",
+      "keyword": "ChatGPT로 영상 만들기, 편집 모르는 직장인도 가능한가",
       "category": "side-income",
       "lang": "ko",
       "priority": 9,
       "status": "pending",
-      "created_at": "2026-11-28T16:01:47.344285",
+      "created_at": "2026-12-02T04:06:33.618779",
       "retry_count": 0,
       "keyword_type": "trend",
-      "search_intent": "부업 또는 1인 창업을 준비 중인 직장인이 AI 마케팅 자동화 도구의 현실 효과를 검색",
-      "angle": "과장된 마케팅 카피를 걷어내고 실제 운영 경험 기반의 솔직한 평가 제시",
+      "search_intent": "콘텐츠 부업이나 SNS 운영을 고민하는 직장인이 AI 영상 도구의 현실적 한계를 알고 싶어 검색",
+      "angle": "비전문가 관점에서 ChatGPT 영상 플러그인의 실제 품질과 한계를 솔직하게 평가",
       "competition_level": "low",
       "references": [
         {
-          "title": "2026년, 시도해 볼 만한 AI 마케팅 자동화 도구 10가지 - Kimi AI",
-          "url": "https://www.kimi.ai/resources/ai-marketing-automation-tools",
-          "source": "www.kimi.ai"
+          "title": "[AI 활용팁] 챗GPT 캡컷 플러그인으로 영상 초안 만들고 고치기",
+          "url": "https://aimatters.co.kr/ai-tool/63293/?ckattempt=1",
+          "source": "aimatters.co.kr"
         },
         {
-          "title": "AI로 날개 단 ‘1인 창업 시대’ 직원·전문가 역할까지 인공지능이 척척 - 스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202611230523003/",
-          "source": "sports.khan.co.kr"
+          "title": "ChatGPT Video Generator & Editor: Make Videos in ChatGPT | CapCut",
+          "url": "https://www.capcut.com/tools/capcut-x-codex",
+          "source": "www.capcut.com"
         },
         {
-          "title": "AI로 날개 단 '1인 창업 시대' 직원·전문가 역할까지 인공지능이 척척 : 네이트 뉴스",
-          "url": "https://m.news.nate.com/view/20261123n01395",
-          "source": "m.news.nate.com"
+          "title": "Can ChatGPT Make Videos? ChatGPT Video Generation in 2026",
+          "url": "https://www.ai-media-studio.com/chatgpt-video-generation",
+          "source": "www.ai-media-studio.com"
         }
       ],
       "expiry_days": 3,
       "content_type_hint": "BREAKING"
     },
     {
-      "id": "5059-en-ai-Best-AI-tools-for-fr",
-      "keyword": "Best AI tools for freelancers to make more money in 2026",
+      "id": "5055-ko-ai-미스트랄-오픈소스-AI,-ChatGP",
+      "keyword": "미스트랄 오픈소스 AI, ChatGPT Plus 구독 끊어도 될까",
       "category": "ai",
+      "lang": "ko",
+      "priority": 9,
+      "status": "pending",
+      "created_at": "2026-12-02T04:06:33.618803",
+      "retry_count": 0,
+      "keyword_type": "trend",
+      "search_intent": "AI 구독 비용이 부담스러운 사용자가 무료 대안을 진지하게 비교하려고 검색",
+      "angle": "일반 사용자 기준으로 오픈소스 AI와 유료 AI의 실제 품질 차이를 체감 가능하게 비교",
+      "competition_level": "medium",
+      "references": [],
+      "expiry_days": 3,
+      "content_type_hint": "BREAKING"
+    },
+    {
+      "id": "5056-ko-tech-economy-AI가-구글-리뷰-대신-답변,-소상공",
+      "keyword": "AI가 구글 리뷰 대신 답변, 소상공인이 써도 괜찮을까",
+      "category": "tech-economy",
+      "lang": "ko",
+      "priority": 8,
+      "status": "pending",
+      "created_at": "2026-12-02T04:06:33.618829",
+      "retry_count": 0,
+      "keyword_type": "trend",
+      "search_intent": "리뷰 관리에 시간을 쏟는 소상공인이나 프리랜서가 AI 자동화의 현실적 리스크를 알고 싶어 검색",
+      "angle": "자동화 편의성 대 고객 신뢰 사이의 트레이드오프를 소상공인 시각에서 솔직하게 분석",
+      "competition_level": "low",
+      "references": [
+        {
+          "title": "소상공인을 위한 AI 활용법 2편 — ChatGPT로 고객 리뷰를 분석하고 가게에서 바꿀 일 찾기",
+          "url": "https://twentytwentyone.tistory.com/2532",
+          "source": "twentytwentyone.tistory.com"
+        },
+        {
+          "title": "Does ChatGPT use Google reviews to recommend local businesses? What is confirmed and what is not",
+          "url": "https://zmienka.com/blog/does-chatgpt-use-google-reviews",
+          "source": "zmienka.com"
+        },
+        {
+          "title": "reply to google reviews ai: Best tools for local businesses",
+          "url": "https://praising.ai/blog/reply-to-google-reviews-ai",
+          "source": "praising.ai"
+        }
+      ],
+      "expiry_days": 3,
+      "content_type_hint": "BREAKING"
+    },
+    {
+      "id": "5057-ko-ai-샤오미-오픈소스-AI-비전-모델,-중",
+      "keyword": "샤오미 오픈소스 AI 비전 모델, 중국 AI 무료로 써도 되나",
+      "category": "ai",
+      "lang": "ko",
+      "priority": 8,
+      "status": "pending",
+      "created_at": "2026-12-02T04:06:33.618861",
+      "retry_count": 0,
+      "keyword_type": "trend",
+      "search_intent": "오픈소스 AI에 관심 있지만 중국산 모델의 신뢰성과 보안을 걱정하는 사용자가 검색",
+      "angle": "샤오미 AI 모델의 기술적 특징보다 일반 사용자의 보안·신뢰 우려에 집중한 현실적 가이드",
+      "competition_level": "low",
+      "references": [
+        {
+          "title": "샤오미, 공간 인식 4B 모델 '샤오미-렌즈-0' 공개 < AI < 기사본문 - 디지털포커스",
+          "url": "https://www.digitalfocus.news/news/articleView.html?idxno=25725",
+          "source": "www.digitalfocus.news"
+        },
+        {
+          "title": "DeepSeek - 나무위키",
+          "url": "https://namu.wiki/w/DeepSeek",
+          "source": "namu.wiki"
+        },
+        {
+          "title": "샤오미, 픽셀 단위 공간 인식하는 4B 모델 '렌즈 제로' 공개 < AI기술 < 기사본문 - AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217991",
+          "source": "www.aitimes.com"
+        }
+      ],
+      "expiry_days": 3,
+      "content_type_hint": "BREAKING"
+    },
+    {
+      "id": "5058-ko-tech-economy-AI-에이전트가-내-웹사이트-방문한다",
+      "keyword": "AI 에이전트가 내 웹사이트 방문한다고? 일반인이 알아야 할 것",
+      "category": "tech-economy",
+      "lang": "ko",
+      "priority": 7,
+      "status": "pending",
+      "created_at": "2026-12-02T04:06:33.618888",
+      "retry_count": 0,
+      "keyword_type": "trend",
+      "search_intent": "블로그나 쇼핑몰을 운영하는 사람이 AI 크롤러·에이전트 방문이 무엇을 의미하는지 알고 싶어 검색",
+      "angle": "AI 에이전트의 웹 활동이 일반 사이트 운영자에게 미치는 영향을 비기술적 언어로 설명",
+      "competition_level": "low",
+      "references": [
+        {
+          "title": "Should an AI agent visiting your website count… · AGI Hunt",
+          "url": "https://agihunt.info/en/p/1a230f224f39f823b3fe6e75d1e",
+          "source": "agihunt.info"
+        },
+        {
+          "title": "Google-Agent Is Changing How Websites Handle AI Traffic. What Publishers Need to Know About Web Bot ",
+          "url": "https://blog.rudrakasturi.com/google-agent-web-bot-auth-how-websites-should-handle-ai-agents/",
+          "source": "blog.rudrakasturi.com"
+        },
+        {
+          "title": "AI Agent Traffic: How to Measure Agent Visits (2026)",
+          "url": "https://www.zeevron.com/insights/ai-agent-traffic",
+          "source": "www.zeevron.com"
+        }
+      ],
+      "expiry_days": 3,
+      "content_type_hint": "BREAKING"
+    },
+    {
+      "id": "5059-en-buying-guide-iPhone-17-vs-Samsung",
+      "keyword": "iPhone 17 vs Samsung Galaxy S25 — which is smarter with AI features",
+      "category": "buying-guide",
       "lang": "en",
       "priority": 8,
       "status": "pending",
-      "created_at": "2026-11-28T16:01:47.344343",
+      "created_at": "2026-12-02T04:06:33.619068",
       "retry_count": 0,
       "keyword_type": "evergreen",
-      "search_intent": "실용 정보 — 프리랜서가 AI로 작업 속도·수입을 늘리고 싶어 검색",
-      "angle": "실제 수익과 연결되는 도구 위주, 과장 없이 솔직한 실무자 톤",
+      "search_intent": "스마트폰 교체를 앞두고 AI 기능 차이를 실사용 기준으로 비교해 구매 결정을 내리려는 의도",
+      "angle": "스펙 수치 없이 실생활 시나리오(문자 요약, 사진 편집, 통역 등)로 AI 기능 체감 차이를 비교",
       "competition_level": "low",
       "references": [
         {
-          "title": "7 Best AI Tools for Freelancers in 2026: My Honest Review of What’s Actually Worth It | by Ayeshha |",
-          "url": "https://medium.com/@ayeshha2398/7-best-ai-tools-for-freelancers-in-2026-my-honest-review-of-whats-actually-worth-it-324b888e285b",
-          "source": "medium.com"
+          "title": "Apple's iPhone 17 vs. Samsung's Galaxy S25: Comparing the Base Flagships - CNET",
+          "url": "https://www.cnet.com/tech/mobile/apples-iphone-17-vs-samsungs-galaxy-s25-comparing-the-base-flagships/",
+          "source": "www.cnet.com"
         },
-        {
-          "title": "Best AI Tools for Freelancers 2026 — Enterprise DNA",
-          "url": "https://enterprisedna.co/resources/blog/best-ai-tools-freelancers-2026/",
-          "source": "enterprisedna.co"
-        },
-        {
-          "title": "The Best AI Tools for Freelancers in 2026",
-          "url": "https://ai-pro.org/learn-ai/articles/top-ai-tools-freelancers-2026",
-          "source": "ai-pro.org"
-        }
-      ],
-      "content_type_hint": "GUIDE"
-    },
-    {
-      "id": "5060-en-buying-guide-iPhone-17-vs-Samsung",
-      "keyword": "iPhone 17 vs Samsung Galaxy S25 camera: which is actually better",
-      "category": "buying-guide",
-      "lang": "en",
-      "priority": 7,
-      "status": "pending",
-      "created_at": "2026-11-28T16:01:47.344364",
-      "retry_count": 0,
-      "keyword_type": "evergreen",
-      "search_intent": "구매 결정 — 스마트폰 교체 시점에 카메라 품질을 기준으로 비교하려는 일반 소비자",
-      "angle": "스펙 나열 없이 실제 사진·영상 결과물 중심, 비전문가가 이해할 수 있는 언어로",
-      "competition_level": "low",
-      "references": [
         {
           "title": "iPhone 17 vs Samsung Galaxy S25 – Full Comparison (Which One Should You Buy?)",
           "url": "https://techsolution.blog/reviews/iphone-17-vs-samsung-galaxy-s25-full-comparison/",
           "source": "techsolution.blog"
         },
         {
-          "title": "r/samsunggalaxy on Reddit: I have the base S25, and my sister just got the iPhone 17. I've compared ",
-          "url": "https://www.reddit.com/r/samsunggalaxy/comments/1pwtcgq/i_have_the_base_s25_and_my_sister_just_got_the/",
-          "source": "www.reddit.com"
-        },
-        {
-          "title": "iPhone 17 vs Samsung Galaxy S25: Honest Comparison 2026",
-          "url": "https://stepphase.com/tech-news/iphone-17-vs-samsung-galaxy-s25-review/",
-          "source": "stepphase.com"
+          "title": "iPhone 17 vs Samsung Galaxy S25: The Compact Flagship Showdown | Technobezz",
+          "url": "https://www.technobezz.com/iphone-17-vs-samsung-galaxy-s25",
+          "source": "www.technobezz.com"
         }
       ],
       "content_type_hint": "GUIDE"
     },
     {
-      "id": "5061-en-tech-economy-Why-does-Google-Maps",
-      "keyword": "Why does Google Maps feel less accurate than it used to in 2026",
-      "category": "tech-economy",
+      "id": "5060-en-buying-guide-Notion-AI-vs-Obsidia",
+      "keyword": "Notion AI vs Obsidian vs Apple Notes — which should non-techies use in 2026",
+      "category": "buying-guide",
       "lang": "en",
-      "priority": 6,
+      "priority": 7,
       "status": "pending",
-      "created_at": "2026-11-28T16:01:47.344418",
+      "created_at": "2026-12-02T04:06:33.619131",
       "retry_count": 0,
       "keyword_type": "evergreen",
-      "search_intent": "불만·의문 — 구글맵 품질 저하를 체감한 일반 사용자가 이유를 궁금해하며 검색",
-      "angle": "알고리즘·광고·AI 변화를 비전문가 언어로 풀어내는 탐구 톤",
+      "search_intent": "노트 앱을 고르려는 일반인이 복잡한 설정 없이 자신에게 맞는 앱을 선택하려는 의도",
+      "angle": "개발자·파워유저가 아닌 사무직·학생·프리랜서 관점에서 세 앱의 진입 장벽·실용성·비용을 솔직 비교",
       "competition_level": "low",
       "references": [
         {
-          "title": "Why Does Google Maps Feel Less Accurate in 2026 and What to Use Instead | Jake's Insights",
-          "url": "https://jakeinsight.com/tech-economy/2026-08-25-google-maps-feel-less-accurate-2026-use-instead/",
-          "source": "jakeinsight.com"
+          "title": "Notion vs Obsidian vs Apple Notes 2026: Which Wins for AI-Augmented Thinking? — TechVerdict.io",
+          "url": "https://www.techverdict.io/articles/notion-vs-obsidian-vs-apple-notes-2026",
+          "source": "www.techverdict.io"
         },
         {
-          "title": "Google Maps has a big problem, and it's getting worse in 2026",
-          "url": "https://www.androidpolice.com/google-maps-has-a-big-problem-and-its-getting-worse-in-2026/",
-          "source": "www.androidpolice.com"
+          "title": "Notion AI vs Obsidian vs Apple Notes — which is actually worth paying for | Jake's Insights",
+          "url": "https://jakeinsight.com/buying-guide/2026-08-19-notion-ai-obsidian-apple-notes-worth-paying/",
+          "source": "jakeinsight.com"
         }
       ],
       "content_type_hint": "GUIDE"
     },
     {
-      "id": "5062-ko-tech-economy-AI-때문에-마케터-일자리-진짜-줄어",
-      "keyword": "AI 때문에 마케터 일자리 진짜 줄어드나 2026 현실",
-      "category": "tech-economy",
+      "id": "5061-ko-ai-ChatGPT-유료-플랜-2026년에",
+      "keyword": "ChatGPT 유료 플랜 2026년에도 월 2만원 낼 가치 있나",
+      "category": "ai",
       "lang": "ko",
       "priority": 9,
       "status": "pending",
-      "created_at": "2026-11-28T16:01:47.344452",
+      "created_at": "2026-12-02T04:06:33.619156",
       "retry_count": 0,
       "keyword_type": "evergreen",
-      "search_intent": "직업 불안 — 마케팅 직군 종사자나 취준생이 미래 고용 가능성을 걱정하며 검색",
-      "angle": "과장된 위기론도, 무조건 괜찮다는 위로도 아닌 실제 채용 데이터·사례 기반 현실 분석",
+      "search_intent": "ChatGPT Plus 구독을 유지할지 해지할지 고민하는 직장인·학생이 실제 사용 가치를 판단하려는 의도",
+      "angle": "개발자가 아닌 일반 직장인 관점에서 무료 버전과의 체감 차이를 솔직하게 따져보는 톤",
       "competition_level": "low",
       "references": [
         {
-          "title": "AI가 마케터 일을 빼앗고 있을까 2026 현실: 사라지는 직무와 살아남는 역할 | Jake's Insights",
-          "url": "https://jakeinsight.com/ko/tech-economy/2026-08-15-ai%EA%B0%80-%EB%A7%88%EC%BC%80%ED%84%B0-%EC%9D%BC%EC%9D%84-%EB%B9%BC%EC%95%97%EA%B3%A0-%EC%9E%88%EC%9D%84%EA%B9%8C-2026-%ED%98%84%EC%8B%A4/",
+          "title": "ChatGPT 유료 플랜 2026년에도 진짜 쓸 만한가 — 6개 플랜 비교 | Jake's Insights",
+          "url": "https://jakeinsight.com/ko/ai/2026-08-23-chatgpt-%EC%9C%A0%EB%A3%8C-%ED%94%8C%EB%9E%9C-2026%EB%85%84%EC%97%90%EB%8F%84-%EC%A7%84%EC%A7%9C-%EC%93%B8-%EB%A7%8C%ED%95%9C%EA%B0%80/",
           "source": "jakeinsight.com"
         }
       ],
       "content_type_hint": "GUIDE"
     },
     {
-      "id": "5063-ko-buying-guide-갤럭시-S25-vs-아이폰-16-카메",
-      "keyword": "갤럭시 S25 vs 아이폰 16 카메라 일반인이 쓰기엔 뭐가 나을까",
-      "category": "buying-guide",
+      "id": "5062-ko-tech-economy-AI-때문에-디자이너-직업-없어지나-",
+      "keyword": "AI 때문에 디자이너 직업 없어지나 현직자 솔직 후기 2026",
+      "category": "tech-economy",
       "lang": "ko",
       "priority": 8,
       "status": "pending",
-      "created_at": "2026-11-28T16:01:47.344472",
+      "created_at": "2026-12-02T04:06:33.619179",
       "retry_count": 0,
       "keyword_type": "evergreen",
-      "search_intent": "구매 결정 — 스마트폰 바꾸려는 일반인이 카메라 기준으로 어느 쪽이 나은지 비교하려 검색",
-      "angle": "스펙 수치 없이 일상 사진·SNS 업로드 기준으로 실제 체감 차이 비교",
+      "search_intent": "그래픽 디자이너 혹은 디자인 직종을 꿈꾸는 사람이 AI로 인한 취업·커리어 전망을 현실적으로 파악하려는 의도",
+      "angle": "현직 디자이너 인터뷰 형식으로 AI가 실제로 대체한 업무와 오히려 더 중요해진 역량을 균형 있게 소개",
       "competition_level": "low",
       "references": [
         {
-          "title": "아이폰16 vs 갤럭시S25 카메라 비교",
-          "url": "https://itdoo.kr/%EC%95%84%EC%9D%B4%ED%8F%B016-vs-%EA%B0%A4%EB%9F%AD%EC%8B%9Cs25-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EB%B9%84%EA%B5%90-30%EB%8C%80-%EC%A7%81%EC%9E%A5%EC%9D%B8%EC%9D%98-%ED%98%84%EB%AA%85%ED%95%9C-%EC%84%A0/",
-          "source": "itdoo.kr"
+          "title": "AI가 디자이너 일자리 없애고 있나, 현직자 솔직 얘기 | Jake's Insights",
+          "url": "https://jakeinsight.com/ko/tech-economy/2026-08-08-ai%EA%B0%80-%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88-%EC%9D%BC%EC%9E%90%EB%A6%AC-%EC%97%86%EC%95%A0%EA%B3%A0-%EC%9E%88%EB%82%98-%ED%98%84%EC%A7%81%EC%9E%90-%EC%86%94%EC%A7%81-%EC%96%98%EA%B8%B0/",
+          "source": "jakeinsight.com"
         },
         {
-          "title": "Samsung Galaxy S25 vs. iPhone 16 | Back Market",
-          "url": "https://www.backmarket.com/en-us/c/samsung/samsung-galaxy-s25-series-vs-iphone-16-series-comparison",
-          "source": "www.backmarket.com"
-        },
-        {
-          "title": "Samsung Galaxy S25 vs iPhone 16 - Which One Offers Better Value?",
-          "url": "https://www.phonebunch.com/news/samsung-galaxy-s25-vs-iphone-16-best-value_9696.html",
-          "source": "www.phonebunch.com"
+          "title": "AI 시대, 디자이너의 일은 정말 사라질까? 냉정하게 정리한 현실과 준비법",
+          "url": "https://caresser.tistory.com/255",
+          "source": "caresser.tistory.com"
         }
       ],
       "content_type_hint": "GUIDE"
     },
     {
-      "id": "5064-ko-side-income-직장인이-AI로-월-부수입-버는-현실",
-      "keyword": "직장인이 AI로 월 부수입 버는 현실적인 방법 2026",
+      "id": "5063-ko-side-income-직장인이-AI로-월-50만원-부수입-",
+      "keyword": "직장인이 AI로 월 50만원 부수입 버는 현실적인 방법 2026",
       "category": "side-income",
       "lang": "ko",
       "priority": 9,
       "status": "pending",
-      "created_at": "2026-11-28T16:01:47.344487",
+      "created_at": "2026-12-02T04:06:33.619228",
       "retry_count": 0,
       "keyword_type": "evergreen",
-      "search_intent": "실용 정보 — 본업 유지하면서 AI 활용해 소득을 늘리고 싶은 사무직이 구체적 방법을 검색",
-      "angle": "과대 포장 없이 실제로 시작 가능한 방법 5가지, 초보자도 이해하는 단계별 톤",
+      "search_intent": "본업을 유지하면서 AI를 활용해 현실적인 부업 수입을 만들고 싶은 사무직·직장인의 의도",
+      "angle": "과장 없이 실제로 가능한 부업 유형(블로그, 번역, 콘텐츠 제작 등)을 AI 도구와 연결해 단계별로 소개",
       "competition_level": "low",
       "references": [
         {
-          "title": "AI로 부업하는 현실적인 방법 2026 직장인 사례와 수익 비교 | Jake's Insights",
-          "url": "https://jakeinsight.com/ko/side-income/2026-08-09-ai%EB%A1%9C-%EB%B6%80%EC%97%85%ED%95%98%EB%8A%94-%ED%98%84%EC%8B%A4%EC%A0%81%EC%9D%B8-%EB%B0%A9%EB%B2%95-2026-%EC%A7%81%EC%9E%A5%EC%9D%B8-%EC%82%AC%EB%A1%80/",
-          "source": "jakeinsight.com"
-        }
-      ],
-      "content_type_hint": "GUIDE"
-    },
-    {
-      "id": "5065-ko-buying-guide-노션-AI-vs-클로드-노트-정리할-",
-      "keyword": "노션 AI vs 클로드 노트 정리할 때 뭐가 더 편할까",
-      "category": "buying-guide",
-      "lang": "ko",
-      "priority": 8,
-      "status": "pending",
-      "created_at": "2026-11-28T16:01:47.344500",
-      "retry_count": 0,
-      "keyword_type": "evergreen",
-      "search_intent": "비교 결정 — 노션 쓰는 사람이 AI 기능 추가 구독과 별도 AI 도구 중 뭘 쓸지 고민하며 검색",
-      "angle": "실제 회의록·아이디어 정리 시나리오 기반, 비개발자 직장인이 공감할 수 있는 비교",
-      "competition_level": "low",
-      "references": [
-        {
-          "title": "노션 AI vs 클로드, 업무 메모 정리엔 어떤 게 더 편할까 | Jake's Insights",
-          "url": "https://jakeinsight.com/ko/buying-guide/2026-09-10-%EB%85%B8%EC%85%98-ai-%ED%81%B4%EB%A1%9C%EB%93%9C-ai-%EC%97%85%EB%AC%B4-%EB%A9%94%EB%AA%A8-%EC%A0%95%EB%A6%AC-%EC%96%B4%EB%96%A4-%EA%B2%8C-%EB%8D%94-%ED%8E%B8%ED%95%9C%EA%B0%80/",
+          "title": "직장인 AI로 부업 시작하는 현실적인 방법 2026: 퇴근 후 두 시간으로 월 50만 원 버는 루트 | Jake's Insights",
+          "url": "https://jakeinsight.com/ko/side-income/2026-08-18-%EC%A7%81%EC%9E%A5%EC%9D%B8-ai%EB%A1%9C-%EB%B6%80%EC%97%85-%EC%8B%9C%EC%9E%91%ED%95%98%EB%8A%94-%ED%98%84%EC%8B%A4%EC%A0%81%EC%9D%B8-%EB%B0%A9%EB%B2%95-2026/",
           "source": "jakeinsight.com"
         },
         {
-          "title": "Notion AI vs Claude for Writing and Notes (2026)",
-          "url": "https://nodifytech.com/notion-ai-vs-claude-writing-notes/",
-          "source": "nodifytech.com"
-        }
-      ],
-      "content_type_hint": "GUIDE"
-    },
-    {
-      "id": "5066-ko-tech-economy-미드저니로-만든-이미지-팔아도-법적으",
-      "keyword": "미드저니로 만든 이미지 팔아도 법적으로 문제없나 2026",
-      "category": "tech-economy",
-      "lang": "ko",
-      "priority": 8,
-      "status": "pending",
-      "created_at": "2026-11-28T16:01:47.344514",
-      "retry_count": 0,
-      "keyword_type": "evergreen",
-      "search_intent": "법적 궁금증·불안 — AI 이미지로 수익 내고 싶지만 저작권 위반이 걱정돼 검색",
-      "angle": "법률 용어 없이 실제 한국에서 판매 시 주의할 점을 실용적으로 정리",
-      "competition_level": "low",
-      "references": [
+          "title": "2026년 AI로 부수입 만드는 현실적인 방법 5가지라이프너드",
+          "url": "https://korlifenerd.com/ai-side-income-realistic-guide-2026/",
+          "source": "korlifenerd.com"
+        },
         {
-          "title": "AI 이미지 생성해서 판매하면 저작권 문제 없나 2026: 한국 법·플랫폼 조건 정리 | Jake's Insights",
-          "url": "https://jakeinsight.com/ko/tech-economy/2026-08-07-ai-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%83%9D%EC%84%B1%ED%95%B4%EC%84%9C-%ED%8C%90%EB%A7%A4%ED%95%98%EB%A9%B4-%EC%A0%80%EC%9E%91%EA%B6%8C-%EB%AC%B8%EC%A0%9C-%EC%97%86%EB%82%98-2026/",
-          "source": "jakeinsight.com"
+          "title": "AI 부업 현실 2026 — 월 50만원 진짜 가능? 4가지 유형 현실 점검 | HowtoAI",
+          "url": "https://www.how-toai.com/blog/ai-side-job-reality-review-2026",
+          "source": "www.how-toai.com"
         }
       ],
       "content_type_hint": "GUIDE"

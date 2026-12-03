@@ -84264,7 +84264,7 @@
       "category": "tech-economy",
       "lang": "en",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-03T08:47:41.501024",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -84289,7 +84289,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-03T12:18:41.260794+00:00",
+      "completed_at": "2026-12-03T12:32:09.843928+00:00"
     },
     {
       "id": "5064-en-ai-Design-circuit-board",
@@ -84314,7 +84316,7 @@
       "category": "ai",
       "lang": "en",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-03T08:47:41.501100",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -84339,7 +84341,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-03T12:18:41.260794+00:00",
+      "completed_at": "2026-12-03T12:35:18.476254+00:00"
     },
     {
       "id": "5066-ko-tech-economy-AI-에이전트-도구-직장인이-진짜-쓸",
@@ -84347,7 +84351,7 @@
       "category": "tech-economy",
       "lang": "ko",
       "priority": 9,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-03T08:47:41.501120",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -84356,7 +84360,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-03T12:18:41.260794+00:00",
+      "completed_at": "2026-12-03T12:21:54.538489+00:00"
     },
     {
       "id": "5067-ko-tech-economy-Cursor가-Grok-Build로-",
@@ -84364,7 +84370,7 @@
       "category": "tech-economy",
       "lang": "ko",
       "priority": 9,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-03T08:47:41.501135",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -84389,7 +84395,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-03T12:18:41.260794+00:00",
+      "completed_at": "2026-12-03T12:25:07.849879+00:00"
     },
     {
       "id": "5068-ko-ai-마이크로소프트-AI-음성-모델-출시,",
@@ -84397,7 +84405,7 @@
       "category": "ai",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-03T08:47:41.501175",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -84406,7 +84414,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-03T12:18:41.260794+00:00",
+      "completed_at": "2026-12-03T12:38:46.134705+00:00"
     },
     {
       "id": "5069-ko-side-income-AI로-인플루언서-마케팅-대행사-없이",
@@ -84414,7 +84424,7 @@
       "category": "side-income",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-03T08:47:41.501189",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -84439,7 +84449,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-03T12:18:41.260794+00:00",
+      "completed_at": "2026-12-03T12:42:04.657157+00:00"
     },
     {
       "id": "5070-ko-tech-economy-AI-영상-편집-도구-2025,-유튜",
@@ -84447,7 +84459,7 @@
       "category": "tech-economy",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-03T08:47:41.501208",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -84456,7 +84468,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-03T12:18:41.260794+00:00",
+      "completed_at": "2026-12-03T12:45:45.915362+00:00"
     },
     {
       "id": "5071-en-buying-guide-Notion-vs-Obsidian-v",
@@ -84496,7 +84510,7 @@
       "category": "buying-guide",
       "lang": "en",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-03T08:47:41.501355",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -84520,7 +84534,9 @@
           "source": "comparia.ai"
         }
       ],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-03T12:18:41.260794+00:00",
+      "completed_at": "2026-12-03T12:48:17.834558+00:00"
     },
     {
       "id": "5073-en-ai-Are-AI-images-legal-",
@@ -84555,7 +84571,7 @@
       "category": "tech-economy",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-03T08:47:41.501416",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -84569,7 +84585,9 @@
           "source": "jakeinsight.com"
         }
       ],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-03T12:18:41.260794+00:00",
+      "completed_at": "2026-12-03T12:51:56.027032+00:00"
     },
     {
       "id": "5075-ko-buying-guide-노션-AI-vs-클로드-—-직장인-메",
@@ -84609,7 +84627,7 @@
       "category": "side-income",
       "lang": "ko",
       "priority": 9,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-03T08:47:41.501442",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -84628,7 +84646,9 @@
           "source": "ai.kqwer.com"
         }
       ],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-03T12:18:41.260794+00:00",
+      "completed_at": "2026-12-03T12:29:20.479639+00:00"
     },
     {
       "id": "5077-ko-buying-guide-갤럭시-S25-vs-아이폰-16-AI",

@@ -84880,7 +84880,7 @@
       "category": "tech-economy",
       "lang": "en",
       "priority": 7,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-05T16:11:26.163128",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -84905,7 +84905,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-05T18:39:12.696570+00:00",
+      "completed_at": "2026-12-05T19:01:24.182146+00:00"
     },
     {
       "id": "5094-en-tech-economy-AI-voice-dictation-a",
@@ -84913,7 +84915,7 @@
       "category": "tech-economy",
       "lang": "en",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-05T16:11:26.163175",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -84938,7 +84940,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-05T18:39:12.696570+00:00",
+      "completed_at": "2026-12-05T18:44:45.970617+00:00"
     },
     {
       "id": "5095-en-ai-run-multiple-Claude-",
@@ -84946,7 +84950,7 @@
       "category": "ai",
       "lang": "en",
       "priority": 9,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-05T16:11:26.163189",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -84971,7 +84975,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-05T18:39:12.696570+00:00",
+      "completed_at": "2026-12-05T18:41:47.827023+00:00"
     },
     {
       "id": "5096-ko-tech-economy-AI-회의록-자동-정리-앱,-직장인이",
@@ -85012,7 +85018,7 @@
       "category": "side-income",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-05T16:11:26.163217",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -85037,7 +85043,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-05T18:39:12.696570+00:00",
+      "completed_at": "2026-12-05T18:48:04.762999+00:00"
     },
     {
       "id": "5098-ko-tech-economy-맥북-보안-취약점-직접-점검-가능한가",
@@ -85045,7 +85053,7 @@
       "category": "tech-economy",
       "lang": "ko",
       "priority": 7,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-05T16:11:26.163228",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -85070,7 +85078,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-05T18:39:12.696570+00:00",
+      "completed_at": "2026-12-05T19:04:40.730488+00:00"
     },
     {
       "id": "5099-ko-tech-economy-AI-음성-받아쓰기-앱,-타이핑보다-",
@@ -85078,7 +85088,7 @@
       "category": "tech-economy",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-05T16:11:26.163264",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -85103,7 +85113,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-05T18:39:12.696570+00:00",
+      "completed_at": "2026-12-05T18:52:06.538193+00:00"
     },
     {
       "id": "5100-en-buying-guide-iPhone-16-vs-Samsung",
@@ -85187,7 +85199,7 @@
       "category": "buying-guide",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-05T16:11:26.163393",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -85201,7 +85213,9 @@
           "source": "jakeinsight.com"
         }
       ],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-05T18:39:12.696570+00:00",
+      "completed_at": "2026-12-05T18:55:10.321897+00:00"
     },
     {
       "id": "5104-ko-side-income-직장인-AI로-부업하는-현실적인-방법",
@@ -85241,7 +85255,7 @@
       "category": "ai",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-05T16:11:26.163413",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -85255,7 +85269,9 @@
           "source": "jakeinsight.com"
         }
       ],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-05T18:39:12.696570+00:00",
+      "completed_at": "2026-12-05T18:58:27.702265+00:00"
     },
     {
       "id": "5106-ko-tech-economy-유튜브-알고리즘-2026-왜-이상한-",
@@ -85263,7 +85279,7 @@
       "category": "tech-economy",
       "lang": "ko",
       "priority": 7,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-05T16:11:26.163422",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -85287,7 +85303,9 @@
           "source": "youmind.com"
         }
       ],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-05T18:39:12.696570+00:00",
+      "completed_at": "2026-12-05T19:08:02.562184+00:00"
     },
     {
       "id": "5107-ko-buying-guide-토스-vs-카카오뱅크-AI-기능-차이",
@@ -85295,7 +85313,7 @@
       "category": "buying-guide",
       "lang": "ko",
       "priority": 7,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-05T16:11:26.163432",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -85309,7 +85327,9 @@
           "source": "jakeinsight.com"
         }
       ],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-05T18:39:12.696570+00:00",
+      "completed_at": "2026-12-05T19:11:03.372043+00:00"
     }
   ]
 }

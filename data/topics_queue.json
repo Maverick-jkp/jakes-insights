@@ -85488,7 +85488,7 @@
       "category": "tech-economy",
       "lang": "en",
       "priority": 7,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-07T20:36:51.148109",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -85513,7 +85513,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-07T23:38:19.625089+00:00",
+      "completed_at": "2026-12-07T23:52:46.901471+00:00"
     },
     {
       "id": "5123-en-tech-economy-open-source-Figma-al",
@@ -85521,7 +85523,7 @@
       "category": "tech-economy",
       "lang": "en",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-07T20:36:51.148175",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -85546,7 +85548,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-07T23:38:19.625089+00:00",
+      "completed_at": "2026-12-07T23:40:45.453661+00:00"
     },
     {
       "id": "5124-en-tech-economy-AI-coding-agent-on-y",
@@ -85587,7 +85591,7 @@
       "category": "side-income",
       "lang": "en",
       "priority": 7,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-07T20:36:51.148222",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -85612,7 +85616,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-07T23:38:19.625089+00:00",
+      "completed_at": "2026-12-07T23:55:28.106622+00:00"
     },
     {
       "id": "5126-ko-tech-economy-AI-보안-방화벽,-직장인도-필요한가",
@@ -85620,7 +85626,7 @@
       "category": "tech-economy",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-07T20:36:51.148244",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -85645,7 +85651,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-07T23:38:19.625089+00:00",
+      "completed_at": "2026-12-07T23:44:19.758584+00:00"
     },
     {
       "id": "5127-ko-side-income-피그마-유료-대신-무료-오픈소스-디자",
@@ -85653,7 +85661,7 @@
       "category": "side-income",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-07T20:36:51.148265",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -85678,7 +85686,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-07T23:38:19.625089+00:00",
+      "completed_at": "2026-12-07T23:47:24.660249+00:00"
     },
     {
       "id": "5128-ko-tech-economy-틱톡-레시피-AI로-정리해주는-앱,-",
@@ -85686,7 +85696,7 @@
       "category": "tech-economy",
       "lang": "ko",
       "priority": 7,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-07T20:36:51.148282",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -85711,7 +85721,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-07T23:38:19.625089+00:00",
+      "completed_at": "2026-12-07T23:58:56.541403+00:00"
     },
     {
       "id": "5129-ko-ai-앱-없는-AI-어시스턴트,-스마트폰-",
@@ -85719,7 +85731,7 @@
       "category": "ai",
       "lang": "ko",
       "priority": 7,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-07T20:36:51.148305",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -85744,7 +85756,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-07T23:38:19.625089+00:00",
+      "completed_at": "2026-12-08T00:02:46.637544+00:00"
     },
     {
       "id": "5130-en-ai-How-to-make-money-wi",
@@ -85816,7 +85830,7 @@
       "category": "ai",
       "lang": "en",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-07T20:36:51.148440",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -85840,7 +85854,9 @@
           "source": "photutorial.com"
         }
       ],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-07T23:38:19.625089+00:00",
+      "completed_at": "2026-12-07T23:50:02.105260+00:00"
     },
     {
       "id": "5133-ko-buying-guide-토스-vs-카카오뱅크-AI-기능-차이",
@@ -85848,7 +85864,7 @@
       "category": "buying-guide",
       "lang": "ko",
       "priority": 7,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-07T20:36:51.148574",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -85862,7 +85878,9 @@
           "source": "jakeinsight.com"
         }
       ],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-07T23:38:19.625089+00:00",
+      "completed_at": "2026-12-08T00:05:55.338654+00:00"
     }
   ]
 }

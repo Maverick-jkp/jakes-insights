@@ -85553,39 +85553,6 @@
       "completed_at": "2026-12-07T23:40:45.453661+00:00"
     },
     {
-      "id": "5124-en-tech-economy-AI-coding-agent-on-y",
-      "keyword": "AI coding agent on your phone: can you really run dev work from mobile?",
-      "category": "tech-economy",
-      "lang": "en",
-      "priority": 7,
-      "status": "pending",
-      "created_at": "2026-12-07T20:36:51.148199",
-      "retry_count": 0,
-      "keyword_type": "trend",
-      "search_intent": "Developers and tech-curious non-coders wondering if AI can let them work from anywhere without a laptop",
-      "angle": "Honest look at whether mobile AI dev tools are genuinely useful or just a novelty",
-      "competition_level": "low",
-      "references": [
-        {
-          "title": "How to work with coding agents from your phone - Flavio Copes",
-          "url": "https://flaviocopes.com/coding-agents-from-phone/",
-          "source": "flaviocopes.com"
-        },
-        {
-          "title": "GitHub - Eslamasabry/opencode-mobile-next: Run Claude Code and OpenCode on your Android phone, no co",
-          "url": "https://github.com/Eslamasabry/opencode-mobile-next",
-          "source": "github.com"
-        },
-        {
-          "title": "No Monitor, No Problem: Coding From My Phone After Turning My PC Into a Server - DEV Community",
-          "url": "https://dev.to/gvegacl/no-monitor-no-problem-coding-from-my-phone-after-turning-my-pc-into-a-server-1mgh",
-          "source": "dev.to"
-        }
-      ],
-      "expiry_days": 3,
-      "content_type_hint": "BREAKING"
-    },
-    {
       "id": "5125-en-side-income-turning-your-users-i",
       "keyword": "turning your users into affiliates: does in-app referral actually grow revenue?",
       "category": "side-income",
@@ -85761,70 +85728,6 @@
       "completed_at": "2026-12-08T00:02:46.637544+00:00"
     },
     {
-      "id": "5130-en-ai-How-to-make-money-wi",
-      "keyword": "How to make money with AI side hustle no coding required",
-      "category": "ai",
-      "lang": "en",
-      "priority": 9,
-      "status": "pending",
-      "created_at": "2026-12-07T20:36:51.148399",
-      "retry_count": 0,
-      "keyword_type": "evergreen",
-      "search_intent": "코딩 모르는 일반인이 AI를 활용해 추가 수입을 얻는 현실적인 방법을 찾는 탐색",
-      "angle": "실제로 비개발자가 2026년에 수익화한 케이스 중심 — Etsy 디지털 상품, AI 카피 서비스, 프롬프트 패키지 등 구체적 채널 소개",
-      "competition_level": "low",
-      "references": [
-        {
-          "title": "AI Side Hustles: How Real People Are Making Money with AI in 2026 | Side Hustle School",
-          "url": "https://sidehustleschool.com/guides/ai-side-hustles/",
-          "source": "sidehustleschool.com"
-        },
-        {
-          "title": "How to Make Money With AI: 12 Realistic Ways (No Coding)",
-          "url": "https://themoneyraccoon.com/how-to-make-money-with-ai/",
-          "source": "themoneyraccoon.com"
-        },
-        {
-          "title": "AI Side Hustles That Don't Require Coding (That I'd Actually Start in 2026) | by Marius Simoliunas |",
-          "url": "https://medium.com/@msimoliunas/ai-side-hustles-that-dont-require-coding-that-i-d-actually-start-in-2026-74c8dc7b1f41",
-          "source": "medium.com"
-        }
-      ],
-      "content_type_hint": "GUIDE"
-    },
-    {
-      "id": "5131-en-buying-guide-iPhone-17-vs-Samsung",
-      "keyword": "iPhone 17 vs Samsung Galaxy S25 camera AI features compared",
-      "category": "buying-guide",
-      "lang": "en",
-      "priority": 8,
-      "status": "pending",
-      "created_at": "2026-12-07T20:36:51.148421",
-      "retry_count": 0,
-      "keyword_type": "evergreen",
-      "search_intent": "스마트폰 교체를 고민하는 일반 소비자가 카메라와 AI 기능 차이를 보고 구매를 결정하려는 탐색",
-      "angle": "스펙 수치 나열 대신 '여행 사진, 음식 사진, 야간 셀카' 같은 실제 상황별로 어느 폰이 더 나은지 비교",
-      "competition_level": "low",
-      "references": [
-        {
-          "title": "iPhone 17 vs Samsung Galaxy S25 – Full Comparison (Which One Should You Buy?)",
-          "url": "https://techsolution.blog/reviews/iphone-17-vs-samsung-galaxy-s25-full-comparison/",
-          "source": "techsolution.blog"
-        },
-        {
-          "title": "IPhone 17 Vs. Samsung Galaxy S25: Full Comparison To Make The Right Choice In 2026 - Recommerce : Le",
-          "url": "https://blog.recommerce.com/en/blog/buyer-guide-refurbished-smartphones/iphone-17-vs-samsung-galaxy-s25-comparatif-complet-pour-faire-le-bon-choix-en-2026-2/",
-          "source": "blog.recommerce.com"
-        },
-        {
-          "title": "iPhone 17 vs Samsung Galaxy S25: Which Flagship Wins",
-          "url": "https://www.laptopoutlet.co.uk/blog/iphone-17-vs-samsung-galaxy-s25.html",
-          "source": "www.laptopoutlet.co.uk"
-        }
-      ],
-      "content_type_hint": "GUIDE"
-    },
-    {
       "id": "5132-en-ai-Are-AI-generated-ima",
       "keyword": "Are AI generated images copyright free to use for business",
       "category": "ai",
@@ -85881,6 +85784,422 @@
       "content_type_hint": "GUIDE",
       "reserved_at": "2026-12-07T23:38:19.625089+00:00",
       "completed_at": "2026-12-08T00:05:55.338654+00:00"
+    },
+    {
+      "id": "5134-en-ai-free-unlimited-AI-as",
+      "keyword": "free unlimited AI assistant apps: too good to be true?",
+      "category": "ai",
+      "lang": "en",
+      "priority": 8,
+      "status": "pending",
+      "created_at": "2026-12-08T19:24:12.245675",
+      "retry_count": 0,
+      "keyword_type": "trend",
+      "search_intent": "Users skeptical of free AI tools want to understand the real trade-offs before trusting one with their data",
+      "angle": "Privacy, data usage, and feature limitations hidden behind 'free unlimited' AI products",
+      "competition_level": "low",
+      "references": [],
+      "expiry_days": 3,
+      "content_type_hint": "BREAKING"
+    },
+    {
+      "id": "5135-en-side-income-AI-social-media-auto",
+      "keyword": "AI social media automation tools: do they actually grow your account",
+      "category": "side-income",
+      "lang": "en",
+      "priority": 7,
+      "status": "pending",
+      "created_at": "2026-12-08T19:24:12.245705",
+      "retry_count": 0,
+      "keyword_type": "trend",
+      "search_intent": "Freelancers and small business owners want to know if AI social media agents deliver genuine ROI before committing",
+      "angle": "Honest look at AI-managed social accounts: engagement quality, algorithm risk, and time saved vs. money spent",
+      "competition_level": "medium",
+      "references": [
+        {
+          "title": "8 best social media automation tools I'm using in 2026",
+          "url": "https://www.gumloop.com/blog/best-social-media-automation-tools",
+          "source": "www.gumloop.com"
+        },
+        {
+          "title": "Best AI Agent for Social Media in 2026: Growth and Video Ads | SPIRITT",
+          "url": "https://spiritt.ai/resources/guides/best-ai-agents-for-social-media",
+          "source": "spiritt.ai"
+        },
+        {
+          "title": "Best AI Agent for Social Media: Top Tools Compared (2026)",
+          "url": "https://techiehub.blog/best-ai-agent-for-social-media/",
+          "source": "techiehub.blog"
+        }
+      ],
+      "expiry_days": 3,
+      "content_type_hint": "BREAKING"
+    },
+    {
+      "id": "5136-en-tech-economy-AI-real-time-call-tr",
+      "keyword": "AI real-time call translator apps: which one works without lag",
+      "category": "tech-economy",
+      "lang": "en",
+      "priority": 8,
+      "status": "pending",
+      "created_at": "2026-12-08T19:24:12.245722",
+      "retry_count": 0,
+      "keyword_type": "trend",
+      "search_intent": "Remote workers and global freelancers need a reliable AI call translation tool for real business situations",
+      "angle": "Practical lag, accuracy, and use-case breakdown for non-technical users doing international calls",
+      "competition_level": "low",
+      "references": [],
+      "expiry_days": 3,
+      "content_type_hint": "BREAKING"
+    },
+    {
+      "id": "5137-ko-buying-guide-AI-에이전트-도구-월-구독료-진짜-",
+      "keyword": "AI 에이전트 도구 월 구독료 진짜 값어치 하나",
+      "category": "buying-guide",
+      "lang": "ko",
+      "priority": 9,
+      "status": "pending",
+      "created_at": "2026-12-08T19:24:12.245753",
+      "retry_count": 0,
+      "keyword_type": "trend",
+      "search_intent": "AI 도구를 쓰고 싶지만 구독료 낭비가 걱정되는 직장인·대학생이 결정 전에 검색",
+      "angle": "비개발자 일반 직장인 관점에서 AI 에이전트 도구의 실제 사용 가치를 솔직하게 따져보는 가이드",
+      "competition_level": "low",
+      "references": [
+        {
+          "title": "월 200달러 AI 구독 비교했더니...구글 'AI 울트라'가 가장 많은 작업 지원 < 산업일반 < AI산업 < 기사본문 - AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218191",
+          "source": "www.aitimes.com"
+        },
+        {
+          "title": "ChatGPT·Claude·Google AI 요금제 비교: 월 $8 Go부터 $20 Pro·원화 구독까지 현실 선택 기준",
+          "url": "https://planbman.tistory.com/entry/ChatGPT%C2%B7Claude%C2%B7Google-AI-%EC%9A%94%EA%B8%88%EC%A0%9C-%EB%B9%84%EA%B5%90-%EC%9B%94-8-Go%EB%B6%80%ED%84%B0-20-Pro%C2%B7%EC%9B%90%ED%99%94-%EA%B5%AC%EB%8F%85%EA%B9%8C%EC%A7%80-%ED%98%84%EC%8B%A4-%EC%84%A0%ED%83%9D-%EA%B8%B0%EC%A4%80",
+          "source": "planbman.tistory.com"
+        },
+        {
+          "title": "What's the best value AI subscription? - Flavio Copes",
+          "url": "https://flaviocopes.com/best-value-ai-subscription/",
+          "source": "flaviocopes.com"
+        }
+      ],
+      "expiry_days": 3,
+      "content_type_hint": "BREAKING"
+    },
+    {
+      "id": "5138-ko-ai-알리바바-AI-영상-생성-모델,-So",
+      "keyword": "알리바바 AI 영상 생성 모델, Sora보다 나은가",
+      "category": "ai",
+      "lang": "ko",
+      "priority": 9,
+      "status": "pending",
+      "created_at": "2026-12-08T19:24:12.245767",
+      "retry_count": 0,
+      "keyword_type": "trend",
+      "search_intent": "AI 영상 생성 도구를 고르려는 콘텐츠 크리에이터·마케터가 알리바바 신모델 성능을 한국어로 확인하려 검색",
+      "angle": "비개발자 콘텐츠 제작자 시선에서 출력 품질·속도·무료 여부를 Sora와 직접 비교",
+      "competition_level": "low",
+      "references": [],
+      "expiry_days": 3,
+      "content_type_hint": "BREAKING"
+    },
+    {
+      "id": "5139-ko-ai-완전-무료-AI-비서-앱,-진짜-괜찮",
+      "keyword": "완전 무료 AI 비서 앱, 진짜 괜찮은 건지 아닌지",
+      "category": "ai",
+      "lang": "ko",
+      "priority": 8,
+      "status": "pending",
+      "created_at": "2026-12-08T19:24:12.245780",
+      "retry_count": 0,
+      "keyword_type": "trend",
+      "search_intent": "ChatGPT 유료 결제가 부담스러운 직장인·대학생이 무료 대안 앱의 신뢰성을 따져보려 검색",
+      "angle": "개인정보 처리 방식, 실제 기능 제한, 광고 여부 등 '무료'의 실체를 일반인 관점으로 분석",
+      "competition_level": "low",
+      "references": [
+        {
+          "title": "zeta(애플리케이션) - 나무위키",
+          "url": "https://namu.wiki/w/zeta(%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98)",
+          "source": "namu.wiki"
+        },
+        {
+          "title": "AI비서가 기차표·경품 싹쓸이… 차단 나선 기업들",
+          "url": "https://www.chosun.com/national/national_general/2026/12/03/KKXA37A27BFSZPGPKUXZ6NXCC4/",
+          "source": "www.chosun.com"
+        },
+        {
+          "title": "전화·예약까지 대신 해 주는 AI 비서 앱 '피클', 무료일까 #쇼츠 - YouTube",
+          "url": "https://www.youtube.com/shorts/bB8OsWmgQtY",
+          "source": "www.youtube.com"
+        }
+      ],
+      "expiry_days": 3,
+      "content_type_hint": "BREAKING"
+    },
+    {
+      "id": "5140-ko-side-income-AI가-소셜미디어-대신-운영해준다면,",
+      "keyword": "AI가 소셜미디어 대신 운영해준다면, 부업으로 써볼 만한가",
+      "category": "side-income",
+      "lang": "ko",
+      "priority": 8,
+      "status": "pending",
+      "created_at": "2026-12-08T19:24:12.245810",
+      "retry_count": 0,
+      "keyword_type": "trend",
+      "search_intent": "SNS 부업을 시작하려는 직장인이 AI 자동화 도구의 실제 효과와 리스크를 알고 싶어 검색",
+      "angle": "알고리즘 패널티 위험, 실제 참여율 변화, 비용 대비 시간 절약 효과를 솔직하게 분석",
+      "competition_level": "low",
+      "references": [
+        {
+          "title": "피클 AI로 돌리는 현실적인 부수익 아이디어 12가지 총정리",
+          "url": "https://mintgreen.tistory.com/885",
+          "source": "mintgreen.tistory.com"
+        },
+        {
+          "title": "이코노미스트 - AI에 13만원 줬더니 '4억원대 수익' 대박…'1인 창업' 새 모델 불어오나",
+          "url": "https://economist.co.kr/article/view/ecn202612060009",
+          "source": "economist.co.kr"
+        },
+        {
+          "title": "퇴사하고 싶어 AI에 13만원 주고 돈 벌라 했더니…10개월 만에 매출 4억 < 국제 < 기사본문 - 주간조선",
+          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60465",
+          "source": "weekly.chosun.com"
+        }
+      ],
+      "expiry_days": 3,
+      "content_type_hint": "BREAKING"
+    },
+    {
+      "id": "5141-ko-ai-실시간-AI-통역-앱,-화상회의에서-",
+      "keyword": "실시간 AI 통역 앱, 화상회의에서 진짜 쓸 수 있나",
+      "category": "ai",
+      "lang": "ko",
+      "priority": 9,
+      "status": "pending",
+      "created_at": "2026-12-08T19:24:12.245833",
+      "retry_count": 0,
+      "keyword_type": "trend",
+      "search_intent": "외국계 기업 취업자·글로벌 클라이언트와 미팅해야 하는 직장인이 실용적인 AI 통역 도구를 찾아 검색",
+      "angle": "실제 화상회의 환경에서의 지연시간, 정확도, 사용 편의성을 비개발자 관점으로 테스트",
+      "competition_level": "low",
+      "references": [
+        {
+          "title": "[해설] 구글 ‘제미나이 4 라이브’ 공개…무료 음성 대화부터 화상회의 통역까지 < 동영상뉴스 < 사용법 < 생성형AI < 기사본문 - 아웃소싱타임스",
+          "url": "https://www.outsourcing.co.kr/news/articleView.html?idxno=204527",
+          "source": "www.outsourcing.co.kr"
+        },
+        {
+          "title": "구글 번역 실시간 통역 사용법: 이어폰 통역부터 Meet 회의 번역까지 - TILNOTE",
+          "url": "https://tilnote.io/en/pages/6b1498599ce5bbb9508472de",
+          "source": "tilnote.io"
+        },
+        {
+          "title": "[Pocus 심층 분석 기획] 구글 '제미나이 4 라이브'… 먼저 말 거는 AI와 실시간 번역 기능 출시 - 한국공공정책신문",
+          "url": "http://knpp.co.kr/news/612521",
+          "source": "knpp.co.kr"
+        }
+      ],
+      "expiry_days": 3,
+      "content_type_hint": "BREAKING"
+    },
+    {
+      "id": "5142-en-buying-guide-Notion-vs-Obsidian-v",
+      "keyword": "Notion vs Obsidian vs Apple Notes in 2026 — which one actually sticks",
+      "category": "buying-guide",
+      "lang": "en",
+      "priority": 7,
+      "status": "pending",
+      "created_at": "2026-12-08T19:24:12.245924",
+      "retry_count": 0,
+      "keyword_type": "evergreen",
+      "search_intent": "노트 앱을 여러 번 갈아탄 경험이 있는 사람이 최종적으로 어느 앱을 써야 할지 결정하려는 의도",
+      "angle": "앱 기능 나열이 아닌 '실제로 꾸준히 쓰게 되는 앱이 어느 것인가'라는 습관/UX 중심 비교",
+      "competition_level": "low",
+      "references": [
+        {
+          "title": "Notion vs Obsidian vs Apple Notes. 60 Day Test, Honest Answer. | by Nadia Okafor | Medium",
+          "url": "https://justtalkingtech.medium.com/notion-vs-obsidian-vs-apple-notes-60-day-test-honest-answer-e358da3212af",
+          "source": "justtalkingtech.medium.com"
+        },
+        {
+          "title": "Notion vs Obsidian vs Apple Notes: Which Note App Is Worth Paying For | Jake's Insights",
+          "url": "https://jakeinsight.com/buying-guide/2026-08-10-notion-obsidian-apple-notes-note-app-worth-paying/",
+          "source": "jakeinsight.com"
+        },
+        {
+          "title": "Notion vs Obsidian vs Apple Notes 2026: Which Wins for AI-Augmented Thinking? — TechVerdict.io",
+          "url": "https://www.techverdict.io/articles/notion-vs-obsidian-vs-apple-notes-2026",
+          "source": "www.techverdict.io"
+        }
+      ],
+      "content_type_hint": "GUIDE"
+    },
+    {
+      "id": "5143-en-buying-guide-iPhone-17-vs-Samsung",
+      "keyword": "iPhone 17 vs Samsung Galaxy S25 — which is better for everyday people",
+      "category": "buying-guide",
+      "lang": "en",
+      "priority": 7,
+      "status": "pending",
+      "created_at": "2026-12-08T19:24:12.245969",
+      "retry_count": 0,
+      "keyword_type": "evergreen",
+      "search_intent": "스펙에 관심 없는 일반 소비자가 다음 스마트폰 교체 시 어느 제품을 사야 할지 결정하려는 의도",
+      "angle": "카메라 화소나 칩셋 성능이 아닌, 실제 일상 사용 경험(배터리, AI 기능, 생태계 편의성) 중심 비교",
+      "competition_level": "low",
+      "references": [],
+      "content_type_hint": "GUIDE"
+    },
+    {
+      "id": "5144-ko-ai-ChatGPT-유료-플랜-월-2만원-",
+      "keyword": "ChatGPT 유료 플랜 월 2만원 진짜 가치 있나 — 직장인 솔직 후기 2026",
+      "category": "ai",
+      "lang": "ko",
+      "priority": 9,
+      "status": "pending",
+      "created_at": "2026-12-08T19:24:12.246000",
+      "retry_count": 0,
+      "keyword_type": "evergreen",
+      "search_intent": "ChatGPT Plus 구독을 고민 중인 직장인이 실제로 돈이 아깝지 않은지 구매 결정을 내리려는 의도",
+      "angle": "개발자가 아닌 일반 직장인(기획, 마케팅, 행정) 기준으로 실제 업무에서 유료 버전이 무료 대비 어느 순간에 차이를 만드는지 솔직하게 서술",
+      "competition_level": "low",
+      "references": [
+        {
+          "title": "ChatGPT 유료 플랜 직장인 관점 솔직 후기: Free·Go·Plus·Pro 비교 | Jake's Insights",
+          "url": "https://jakeinsight.com/ko/ai/2026-10-03-chatgpt-%EC%9C%A0%EB%A3%8C-%ED%94%8C%EB%9E%9C-%ED%95%9C-%EB%8B%AC-%EC%8D%A8%EB%B3%B8-%EC%86%94%EC%A7%81-%ED%9B%84%EA%B8%B0-%EC%A7%81%EC%9E%A5%EC%9D%B8-%EA%B4%80%EC%A0%90/",
+          "source": "jakeinsight.com"
+        }
+      ],
+      "content_type_hint": "GUIDE"
+    },
+    {
+      "id": "5145-ko-tech-economy-AI-때문에-디자이너-일자리-없어지나",
+      "keyword": "AI 때문에 디자이너 일자리 없어지나 — 현직자가 말하는 2026 현실",
+      "category": "tech-economy",
+      "lang": "ko",
+      "priority": 9,
+      "status": "pending",
+      "created_at": "2026-12-08T19:24:12.246013",
+      "retry_count": 0,
+      "keyword_type": "evergreen",
+      "search_intent": "디자인 직군 종사자 또는 디자인 전공 준비생이 AI로 인한 취업/커리어 위협을 현실적으로 파악하려는 의도",
+      "angle": "공포를 조장하거나 무조건 낙관하지 않고, 실제 현직 디자이너 사례를 통해 어떤 역할이 줄고 어떤 역할이 남는지 정리",
+      "competition_level": "low",
+      "references": [
+        {
+          "title": "AI가 디자이너 일자리 없애고 있나, 현직자 솔직 얘기 | Jake's Insights",
+          "url": "https://jakeinsight.com/ko/tech-economy/2026-08-08-ai%EA%B0%80-%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88-%EC%9D%BC%EC%9E%90%EB%A6%AC-%EC%97%86%EC%95%A0%EA%B3%A0-%EC%9E%88%EB%82%98-%ED%98%84%EC%A7%81%EC%9E%90-%EC%86%94%EC%A7%81-%EC%96%98%EA%B8%B0/",
+          "source": "jakeinsight.com"
+        }
+      ],
+      "content_type_hint": "GUIDE"
+    },
+    {
+      "id": "5146-ko-buying-guide-갤럭시-S25-vs-아이폰-16-AI",
+      "keyword": "갤럭시 S25 vs 아이폰 16 AI 기능 비교 — 일반인 기준으로",
+      "category": "buying-guide",
+      "lang": "ko",
+      "priority": 8,
+      "status": "pending",
+      "created_at": "2026-12-08T19:24:12.246024",
+      "retry_count": 0,
+      "keyword_type": "evergreen",
+      "search_intent": "스마트폰 교체를 앞둔 일반 소비자가 두 제품의 AI 기능 차이를 실생활 기준으로 비교하려는 의도",
+      "angle": "갤럭시 AI(서클 투 서치 등)와 애플 인텔리전스를 실제 일상 시나리오(카카오톡 요약, 사진 편집, 번역)로 비교",
+      "competition_level": "low",
+      "references": [
+        {
+          "title": "갤럭시 S25 vs 아이폰 16 AI 기능 일반인 비교 — 실제로 매일 쓰게 되는 건 어느 쪽인가 | Jake's Insights",
+          "url": "https://jakeinsight.com/ko/buying-guide/2026-10-04-%EA%B0%A4%EB%9F%AD%EC%8B%9C-s25-%EC%95%84%EC%9D%B4%ED%8F%B0-16-ai-%EA%B8%B0%EB%8A%A5-%EC%9D%BC%EB%B0%98%EC%9D%B8-%EB%B9%84%EA%B5%90-%EA%B0%9C%EB%B0%9C%EC%9E%90-%EC%95%84%EB%8B%8C-%EC%82%AC%EB%9E%8C-%EA%B8%B0%EC%A4%80/",
+          "source": "jakeinsight.com"
+        }
+      ],
+      "content_type_hint": "GUIDE"
+    },
+    {
+      "id": "5147-ko-side-income-GPT로-부업하는-현실적인-방법-—-",
+      "keyword": "GPT로 부업하는 현실적인 방법 — 월 50만원 가능한가",
+      "category": "side-income",
+      "lang": "ko",
+      "priority": 9,
+      "status": "pending",
+      "created_at": "2026-12-08T19:24:12.246034",
+      "retry_count": 0,
+      "keyword_type": "evergreen",
+      "search_intent": "AI를 활용한 부업에 관심 있는 직장인/대학생이 실제로 얼마를 벌 수 있는지 현실적인 정보를 원하는 의도",
+      "angle": "과장된 성공 스토리 대신, 실제 가능한 부업 유형(블로그, 번역, 콘텐츠 대행 등)과 현실적인 수입 범위를 솔직하게 정리",
+      "competition_level": "low",
+      "references": [
+        {
+          "title": "직장인 AI로 부업 시작하는 현실적인 방법 2026: 퇴근 후 두 시간으로 월 50만 원 버는 루트 | Jake's Insights",
+          "url": "https://jakeinsight.com/ko/side-income/2026-08-18-%EC%A7%81%EC%9E%A5%EC%9D%B8-ai%EB%A1%9C-%EB%B6%80%EC%97%85-%EC%8B%9C%EC%9E%91%ED%95%98%EB%8A%94-%ED%98%84%EC%8B%A4%EC%A0%81%EC%9D%B8-%EB%B0%A9%EB%B2%95-2026/",
+          "source": "jakeinsight.com"
+        },
+        {
+          "title": "AI로 부업하기: ChatGPT 활용해서 월 100만원 추가 수입 만드는 법 | N잡노트 블로그",
+          "url": "https://njobnote.com/blog/ai-side-hustle-chatgpt",
+          "source": "njobnote.com"
+        }
+      ],
+      "content_type_hint": "GUIDE"
+    },
+    {
+      "id": "5148-ko-buying-guide-노션-AI-vs-클로드-—-업무-메모",
+      "keyword": "노션 AI vs 클로드 — 업무 메모 정리에는 뭐가 더 나을까",
+      "category": "buying-guide",
+      "lang": "ko",
+      "priority": 7,
+      "status": "pending",
+      "created_at": "2026-12-08T19:24:12.246045",
+      "retry_count": 0,
+      "keyword_type": "evergreen",
+      "search_intent": "업무 생산성을 높이고 싶은 직장인이 노션 AI 구독을 추가할지, 클로드를 쓸지 비교해서 결정하려는 의도",
+      "angle": "회의록 정리, 보고서 초안, 아이디어 정리 등 실제 업무 시나리오별로 어느 도구가 더 편리한지 비교",
+      "competition_level": "low",
+      "references": [
+        {
+          "title": "노션 AI vs 클로드, 업무 메모 정리엔 어떤 게 더 편할까 | Jake's Insights",
+          "url": "https://jakeinsight.com/ko/buying-guide/2026-09-10-%EB%85%B8%EC%85%98-ai-%ED%81%B4%EB%A1%9C%EB%93%9C-ai-%EC%97%85%EB%AC%B4-%EB%A9%94%EB%AA%A8-%EC%A0%95%EB%A6%AC-%EC%96%B4%EB%96%A4-%EA%B2%8C-%EB%8D%94-%ED%8E%B8%ED%95%9C%EA%B0%80/",
+          "source": "jakeinsight.com"
+        },
+        {
+          "title": "\"Claude vs Notion AI: Which One Actually Fits Your Team's Documents in 2026?\"",
+          "url": "https://resources.rework.com/tools/ai-tools/claude-vs-notion-ai",
+          "source": "resources.rework.com"
+        }
+      ],
+      "content_type_hint": "GUIDE"
+    },
+    {
+      "id": "5149-ko-buying-guide-토스-vs-카카오뱅크-vs-네이버페이",
+      "keyword": "토스 vs 카카오뱅크 vs 네이버페이 — 2026년 어디가 제일 편한가",
+      "category": "buying-guide",
+      "lang": "ko",
+      "priority": 7,
+      "status": "pending",
+      "created_at": "2026-12-08T19:24:12.246056",
+      "retry_count": 0,
+      "keyword_type": "evergreen",
+      "search_intent": "주거래 금융 앱을 하나로 정리하려는 20-40대가 각 서비스의 실생활 편의성을 비교하려는 의도",
+      "angle": "금리나 금융 스펙이 아닌, AI 지출 분석·송금 UX·혜택 접근성 등 일상 편의 기준으로 세 플랫폼 비교",
+      "competition_level": "low",
+      "references": [
+        {
+          "title": "2026년 간편결제 앱 비교 총정리 – 카카오페이 vs 네이버페이 vs 토스 vs 삼성페이, 어떤 게 가장 좋을까? - for healthier lives",
+          "url": "https://freehealthier.com/2026%EB%85%84-%EA%B0%84%ED%8E%B8%EA%B2%B0%EC%A0%9C-%EC%95%B1-%EB%B9%84%EA%B5%90-%EC%B4%9D%EC%A0%95%EB%A6%AC-%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%8E%98%EC%9D%B4-vs-%EB%84%A4%EC%9D%B4%EB%B2%84/",
+          "source": "freehealthier.com"
+        },
+        {
+          "title": "네이버페이 vs 카카오페이 vs 토스 비교 2026 | 포인트·혜택 가장 많이 받는 방법 - 기획자의 까다로운 Pick",
+          "url": "https://hoypick.tistory.com/813",
+          "source": "hoypick.tistory.com"
+        },
+        {
+          "title": "카카오페이 vs 토스 vs 네이버페이 — 간편결제 혜택·적립·활용 비교 | 2026년 최신 가이드 | TrendMetricLab",
+          "url": "https://trendmetriclab.com/guides/kakao-toss-pay-compare/",
+          "source": "trendmetriclab.com"
+        }
+      ],
+      "content_type_hint": "GUIDE"
     }
   ]
 }

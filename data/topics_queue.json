@@ -85791,7 +85791,7 @@
       "category": "ai",
       "lang": "en",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-08T19:24:12.245675",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -85800,7 +85800,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-08T21:47:20.373138+00:00",
+      "completed_at": "2026-12-08T22:01:35.307554+00:00"
     },
     {
       "id": "5135-en-side-income-AI-social-media-auto",
@@ -85841,7 +85843,7 @@
       "category": "tech-economy",
       "lang": "en",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-08T19:24:12.245722",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -85850,7 +85852,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-08T21:47:20.373138+00:00",
+      "completed_at": "2026-12-08T22:04:42.244965+00:00"
     },
     {
       "id": "5137-ko-buying-guide-AI-에이전트-도구-월-구독료-진짜-",
@@ -85858,7 +85862,7 @@
       "category": "buying-guide",
       "lang": "ko",
       "priority": 9,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-08T19:24:12.245753",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -85883,7 +85887,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-08T21:47:20.373138+00:00",
+      "completed_at": "2026-12-08T21:51:01.228536+00:00"
     },
     {
       "id": "5138-ko-ai-알리바바-AI-영상-생성-모델,-So",
@@ -85891,7 +85897,7 @@
       "category": "ai",
       "lang": "ko",
       "priority": 9,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-08T19:24:12.245767",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -85900,7 +85906,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-08T21:47:20.373138+00:00",
+      "completed_at": "2026-12-08T21:54:31.552478+00:00"
     },
     {
       "id": "5139-ko-ai-완전-무료-AI-비서-앱,-진짜-괜찮",
@@ -85908,7 +85916,7 @@
       "category": "ai",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-08T19:24:12.245780",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -85933,7 +85941,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-08T21:47:20.373138+00:00",
+      "completed_at": "2026-12-08T22:08:29.389255+00:00"
     },
     {
       "id": "5140-ko-side-income-AI가-소셜미디어-대신-운영해준다면,",
@@ -85941,7 +85951,7 @@
       "category": "side-income",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-08T19:24:12.245810",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -85966,7 +85976,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-08T21:47:20.373138+00:00",
+      "completed_at": "2026-12-08T22:11:59.004894+00:00"
     },
     {
       "id": "5141-ko-ai-실시간-AI-통역-앱,-화상회의에서-",
@@ -85974,7 +85986,7 @@
       "category": "ai",
       "lang": "ko",
       "priority": 9,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-08T19:24:12.245833",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -85999,7 +86011,9 @@
         }
       ],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-08T21:47:20.373138+00:00",
+      "completed_at": "2026-12-08T21:58:32.841764+00:00"
     },
     {
       "id": "5142-en-buying-guide-Notion-vs-Obsidian-v",
@@ -86148,7 +86162,7 @@
       "category": "buying-guide",
       "lang": "ko",
       "priority": 7,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-08T19:24:12.246045",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -86167,7 +86181,9 @@
           "source": "resources.rework.com"
         }
       ],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-08T21:47:20.373138+00:00",
+      "completed_at": "2026-12-08T22:15:03.705761+00:00"
     },
     {
       "id": "5149-ko-buying-guide-토스-vs-카카오뱅크-vs-네이버페이",

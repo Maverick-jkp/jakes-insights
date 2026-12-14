@@ -86795,7 +86795,7 @@
       "category": "buying-guide",
       "lang": "en",
       "priority": 7,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-13T22:42:13.964768",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -86804,7 +86804,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-14T01:35:11.885343+00:00",
+      "completed_at": "2026-12-14T01:49:54.562660+00:00"
     },
     {
       "id": "5213-ko-ai-구글-헬스-AI-스마트폰으로-건강-관",
@@ -86812,7 +86814,7 @@
       "category": "ai",
       "lang": "ko",
       "priority": 9,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-13T22:42:13.964828",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -86821,7 +86823,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-14T01:35:11.885343+00:00",
+      "completed_at": "2026-12-14T01:38:33.364220+00:00"
     },
     {
       "id": "5214-ko-tech-economy-구독-말고-한-번-결제-맥-앱,-진짜",
@@ -86829,7 +86833,7 @@
       "category": "tech-economy",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-13T22:42:13.964846",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -86838,7 +86842,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-14T01:35:11.885343+00:00",
+      "completed_at": "2026-12-14T01:41:08.018723+00:00"
     },
     {
       "id": "5215-ko-tech-economy-AI-CRM-중소기업-써볼-만한가,-",
@@ -86846,7 +86852,7 @@
       "category": "tech-economy",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-13T22:42:13.964862",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -86855,7 +86861,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-14T01:35:11.885343+00:00",
+      "completed_at": "2026-12-14T01:43:30.975997+00:00"
     },
     {
       "id": "5216-ko-ai-브라우저에서-무료-AI-음악-마스터링",
@@ -86863,7 +86871,7 @@
       "category": "ai",
       "lang": "ko",
       "priority": 7,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-13T22:42:13.964878",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -86872,7 +86880,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-14T01:35:11.885343+00:00",
+      "completed_at": "2026-12-14T01:52:29.790176+00:00"
     },
     {
       "id": "5217-en-ai-How-to-make-money-wi",
@@ -86944,7 +86954,7 @@
       "category": "buying-guide",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-13T22:42:13.965049",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -86952,7 +86962,9 @@
       "angle": "스펙표 없이 — 사진 편집, 통화 녹음 요약, 번역, 갤러리 검색 등 실생활 기능 중심으로 비개발자 톤 비교",
       "competition_level": "low",
       "references": [],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-14T01:35:11.885343+00:00",
+      "completed_at": "2026-12-14T01:45:44.451895+00:00"
     },
     {
       "id": "5222-ko-buying-guide-토스-vs-카카오뱅크-AI-기능-비교",
@@ -86960,7 +86972,7 @@
       "category": "buying-guide",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-13T22:42:13.965109",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -86968,7 +86980,9 @@
       "angle": "소비 분석, 자동 저축, 챗봇 상담 등 실제 앱 기능을 써본 사람 관점에서 비교 — 금융 전문용어 최소화",
       "competition_level": "low",
       "references": [],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-14T01:35:11.885343+00:00",
+      "completed_at": "2026-12-14T01:48:01.506486+00:00"
     }
   ]
 }

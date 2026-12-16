@@ -87244,7 +87244,7 @@
       "category": "tech-economy",
       "lang": "en",
       "priority": 7,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-16T17:51:34.735105",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -87253,7 +87253,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-16T19:47:55.054382+00:00",
+      "completed_at": "2026-12-16T20:08:03.480000+00:00"
     },
     {
       "id": "5249-en-tech-economy-AI-CRM-tools-for-sma",
@@ -87261,7 +87263,7 @@
       "category": "tech-economy",
       "lang": "en",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-16T17:51:34.735130",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -87270,7 +87272,9 @@
       "competition_level": "medium",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-16T19:47:55.054382+00:00",
+      "completed_at": "2026-12-16T19:57:48.411405+00:00"
     },
     {
       "id": "5250-en-ai-Google-Lyria-AI-musi",
@@ -87278,7 +87282,7 @@
       "category": "ai",
       "lang": "en",
       "priority": 9,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-16T17:51:34.735150",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -87287,7 +87291,9 @@
       "competition_level": "medium",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-16T19:47:55.054382+00:00",
+      "completed_at": "2026-12-16T19:50:20.478556+00:00"
     },
     {
       "id": "5251-en-tech-economy-AI-support-ticket-to",
@@ -87295,7 +87301,7 @@
       "category": "tech-economy",
       "lang": "en",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-16T17:51:34.735169",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -87304,7 +87310,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-16T19:47:55.054382+00:00",
+      "completed_at": "2026-12-16T20:00:19.789933+00:00"
     },
     {
       "id": "5252-ko-tech-economy-AI-회의-노트-앱-써봤더니:-봇-없",
@@ -87312,7 +87320,7 @@
       "category": "tech-economy",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-16T17:51:34.735188",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -87321,7 +87329,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-16T19:47:55.054382+00:00",
+      "completed_at": "2026-12-16T20:03:12.238096+00:00"
     },
     {
       "id": "5253-ko-tech-economy-Google-Lyria로-음악-만들기",
@@ -87329,7 +87339,7 @@
       "category": "tech-economy",
       "lang": "ko",
       "priority": 9,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-16T17:51:34.735207",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -87338,7 +87348,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-16T19:47:55.054382+00:00",
+      "completed_at": "2026-12-16T19:53:02.660278+00:00"
     },
     {
       "id": "5254-ko-tech-economy-AI-CRM이-HubSpot을-대체할",
@@ -87346,7 +87358,7 @@
       "category": "tech-economy",
       "lang": "ko",
       "priority": 7,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-16T17:51:34.735230",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -87355,7 +87367,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-16T19:47:55.054382+00:00",
+      "completed_at": "2026-12-16T20:10:34.866860+00:00"
     },
     {
       "id": "5255-ko-tech-economy-AI로-광고-소재-자동-생성,-마케터",
@@ -87363,7 +87377,7 @@
       "category": "tech-economy",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-16T17:51:34.735248",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -87372,7 +87386,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-16T19:47:55.054382+00:00",
+      "completed_at": "2026-12-16T20:05:38.972618+00:00"
     },
     {
       "id": "5256-ko-side-income-AI-고객-지원-자동화,-스타트업이-",
@@ -87380,7 +87396,7 @@
       "category": "side-income",
       "lang": "ko",
       "priority": 7,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-16T17:51:34.735264",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -87389,7 +87405,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-16T19:47:55.054382+00:00",
+      "completed_at": "2026-12-16T20:13:33.500518+00:00"
     },
     {
       "id": "5257-en-ai-Are-AI-generated-ima",
@@ -87397,7 +87415,7 @@
       "category": "ai",
       "lang": "en",
       "priority": 9,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-16T17:51:34.735333",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -87405,7 +87423,9 @@
       "angle": "법률 전문가 톤이 아닌 실제 사용자 관점에서 '이걸 써도 되나?'라는 질문에 명확하게 답하는 톤. 최신 판례와 플랫폼 정책 중심",
       "competition_level": "low",
       "references": [],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-16T19:47:55.054382+00:00",
+      "completed_at": "2026-12-16T19:55:24.438709+00:00"
     },
     {
       "id": "5258-en-buying-guide-Notion-AI-vs-Obsidia",

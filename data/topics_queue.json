@@ -87974,7 +87974,7 @@
       "category": "ai",
       "lang": "en",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-20T13:07:45.673465",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -87983,7 +87983,9 @@
       "competition_level": "medium",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-20T15:34:21.828821+00:00",
+      "completed_at": "2026-12-20T15:42:28.648314+00:00"
     },
     {
       "id": "5300-en-ai-Tarry-AI:-running-a-",
@@ -87991,7 +87993,7 @@
       "category": "ai",
       "lang": "en",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-20T13:07:45.673479",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -88000,7 +88002,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-20T15:34:21.828821+00:00",
+      "completed_at": "2026-12-20T15:44:33.860552+00:00"
     },
     {
       "id": "5301-en-ai-Fish-Audio-open-voic",
@@ -88008,7 +88012,7 @@
       "category": "ai",
       "lang": "en",
       "priority": 7,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-20T13:07:45.673495",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -88017,7 +88021,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-20T15:34:21.828821+00:00",
+      "completed_at": "2026-12-20T15:53:43.709221+00:00"
     },
     {
       "id": "5302-ko-ai-DeepSeek-무료-AI-모델,-C",
@@ -88042,7 +88048,7 @@
       "category": "tech-economy",
       "lang": "ko",
       "priority": 9,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-20T13:07:45.673536",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -88051,7 +88057,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-20T15:34:21.828821+00:00",
+      "completed_at": "2026-12-20T15:37:27.101810+00:00"
     },
     {
       "id": "5304-ko-ai-Claude·ChatGPT에게-일정-",
@@ -88076,7 +88084,7 @@
       "category": "ai",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-20T13:07:45.673573",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -88085,7 +88093,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-20T15:34:21.828821+00:00",
+      "completed_at": "2026-12-20T15:47:07.988968+00:00"
     },
     {
       "id": "5306-ko-tech-economy-AI-코드-리뷰-도구-진짜-써볼-만한",
@@ -88093,7 +88103,7 @@
       "category": "tech-economy",
       "lang": "ko",
       "priority": 7,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-20T13:07:45.673589",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -88102,7 +88112,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-20T15:34:21.828821+00:00",
+      "completed_at": "2026-12-20T15:56:23.728141+00:00"
     },
     {
       "id": "5307-en-ai-Will-AI-replace-grap",
@@ -88142,7 +88154,7 @@
       "category": "buying-guide",
       "lang": "en",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-20T13:07:45.673713",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -88150,7 +88162,9 @@
       "angle": "플러그인 설정·마크다운 문법 없이 실제 일상 사용(회의 메모, 아이디어 정리, 독서 기록)에 초점을 맞춘 비개발자 친화적 비교",
       "competition_level": "low",
       "references": [],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-20T15:34:21.828821+00:00",
+      "completed_at": "2026-12-20T15:48:43.464920+00:00"
     },
     {
       "id": "5310-ko-ai-ChatGPT-유료-플랜-월-2만원-",
@@ -88158,7 +88172,7 @@
       "category": "ai",
       "lang": "ko",
       "priority": 9,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-20T13:07:45.673729",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -88166,7 +88180,9 @@
       "angle": "개발자가 아닌 일반 직장인(기획, 마케팅, 행정) 관점에서 실제로 많이 쓰는 기능과 무료 버전과의 체감 차이를 솔직하게 비교",
       "competition_level": "low",
       "references": [],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-20T15:34:21.828821+00:00",
+      "completed_at": "2026-12-20T15:40:04.005628+00:00"
     },
     {
       "id": "5311-ko-tech-economy-AI-때문에-마케터-일자리-없어지나-",
@@ -88206,7 +88222,7 @@
       "category": "ai",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-20T13:07:45.673799",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -88214,7 +88230,9 @@
       "angle": "IT 전문가가 아닌 평범한 사무직(회의록 정리, 보고서 초안, 업무 일지)의 실사용 경험 중심으로 기대와 현실 차이를 솔직하게 서술",
       "competition_level": "low",
       "references": [],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-20T15:34:21.828821+00:00",
+      "completed_at": "2026-12-20T15:51:16.300385+00:00"
     },
     {
       "id": "5314-ko-ai-미드저니로-만든-AI-그림-팔면-불법",
@@ -88222,7 +88240,7 @@
       "category": "ai",
       "lang": "ko",
       "priority": 7,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-20T13:07:45.673814",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -88230,7 +88248,9 @@
       "angle": "법률 전문 용어 없이, 실제로 판매를 시도하는 일반인 관점에서 현행 저작권법 해석과 플랫폼별 정책 차이를 쉽고 명확하게 정리",
       "competition_level": "low",
       "references": [],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-20T15:34:21.828821+00:00",
+      "completed_at": "2026-12-20T15:59:08.211227+00:00"
     },
     {
       "id": "5315-ko-tech-economy-유튜브-알고리즘이-이상한-영상만-추천",

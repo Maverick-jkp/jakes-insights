@@ -88273,7 +88273,7 @@
       "category": "ai",
       "lang": "en",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-22T14:52:27.569525",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -88282,7 +88282,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-22T17:25:21.398660+00:00",
+      "completed_at": "2026-12-22T17:36:43.626464+00:00"
     },
     {
       "id": "5329-en-ai-GPT-Ada-for-chips-an",
@@ -88290,7 +88292,7 @@
       "category": "ai",
       "lang": "en",
       "priority": 9,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-22T14:52:27.569553",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -88299,7 +88301,9 @@
       "competition_level": "medium",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-22T17:25:21.398660+00:00",
+      "completed_at": "2026-12-22T17:27:51.010971+00:00"
     },
     {
       "id": "5330-en-buying-guide-dumbphone-mode-for-i",
@@ -88324,7 +88328,7 @@
       "category": "tech-economy",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-22T14:52:27.569615",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -88333,7 +88337,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-22T17:25:21.398660+00:00",
+      "completed_at": "2026-12-22T17:39:16.229944+00:00"
     },
     {
       "id": "5332-ko-ai-AI-도구-쓸-때-회사-데이터-유출-",
@@ -88341,7 +88347,7 @@
       "category": "ai",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-22T14:52:27.569635",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -88350,7 +88356,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-22T17:25:21.398660+00:00",
+      "completed_at": "2026-12-22T17:42:17.560053+00:00"
     },
     {
       "id": "5333-ko-tech-economy-스마트폰-사용-줄이는-앱-진짜-효과-",
@@ -88375,7 +88383,7 @@
       "category": "side-income",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-22T14:52:27.569680",
       "retry_count": 0,
       "keyword_type": "trend",
@@ -88384,7 +88392,9 @@
       "competition_level": "low",
       "references": [],
       "expiry_days": 3,
-      "content_type_hint": "BREAKING"
+      "content_type_hint": "BREAKING",
+      "reserved_at": "2026-12-22T17:25:21.398660+00:00",
+      "completed_at": "2026-12-22T17:44:55.058947+00:00"
     },
     {
       "id": "5335-en-ai-How-to-make-money-wi",
@@ -88392,7 +88402,7 @@
       "category": "ai",
       "lang": "en",
       "priority": 9,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-22T14:52:27.569791",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -88400,7 +88410,9 @@
       "angle": "실제로 돈이 되는 5가지 방법(AI 콘텐츠 판매, 프롬프트 패키지 등)을 초보자 관점에서 단계별로 정리",
       "competition_level": "low",
       "references": [],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-22T17:25:21.398660+00:00",
+      "completed_at": "2026-12-22T17:29:58.024587+00:00"
     },
     {
       "id": "5336-en-buying-guide-iPhone-17-vs-Samsung",
@@ -88424,7 +88436,7 @@
       "category": "ai",
       "lang": "en",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-22T14:52:27.569835",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -88432,7 +88444,9 @@
       "angle": "저작권·라이선스 이슈를 비전문가 언어로 설명, Midjourney·Adobe Firefly·DALL-E 각각의 상업 이용 규정 비교",
       "competition_level": "low",
       "references": [],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-22T17:25:21.398660+00:00",
+      "completed_at": "2026-12-22T17:47:04.079227+00:00"
     },
     {
       "id": "5338-ko-ai-ChatGPT-유료-플랜-2026-진",
@@ -88440,7 +88454,7 @@
       "category": "ai",
       "lang": "ko",
       "priority": 9,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-22T14:52:27.569857",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -88448,7 +88462,9 @@
       "angle": "실제 한 달 사용 후기 형식으로 무료 플랜과 차이를 솔직하게 비교, 어떤 사람에게 추천/비추천인지 결론 제시",
       "competition_level": "low",
       "references": [],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-22T17:25:21.398660+00:00",
+      "completed_at": "2026-12-22T17:32:30.916941+00:00"
     },
     {
       "id": "5339-ko-side-income-AI로-부업하는-현실적인-방법-직장인",
@@ -88472,7 +88488,7 @@
       "category": "ai",
       "lang": "ko",
       "priority": 8,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-22T14:52:27.569920",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -88480,7 +88496,9 @@
       "angle": "개발자 아닌 마케터·사무직 관점에서 실제 업무(회의록·기획서·아이디어 정리)에 얼마나 도움이 됐는지 구체적 사례로 리뷰",
       "competition_level": "low",
       "references": [],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-22T17:25:21.398660+00:00",
+      "completed_at": "2026-12-22T17:49:39.437005+00:00"
     },
     {
       "id": "5341-ko-tech-economy-AI-때문에-디자이너-일자리-사라질까",
@@ -88488,7 +88506,7 @@
       "category": "tech-economy",
       "lang": "ko",
       "priority": 9,
-      "status": "pending",
+      "status": "completed",
       "created_at": "2026-12-22T14:52:27.569937",
       "retry_count": 0,
       "keyword_type": "evergreen",
@@ -88496,7 +88514,9 @@
       "angle": "AI가 대체하는 디자인 작업 vs 아직 사람이 필요한 영역을 현직자 사례로 구분, 살아남기 위한 스킬 전환 방향 제안",
       "competition_level": "low",
       "references": [],
-      "content_type_hint": "GUIDE"
+      "content_type_hint": "GUIDE",
+      "reserved_at": "2026-12-22T17:25:21.398660+00:00",
+      "completed_at": "2026-12-22T17:35:06.713913+00:00"
     },
     {
       "id": "5342-ko-buying-guide-클로드-vs-챗GPT-한국어-글쓰기-",
